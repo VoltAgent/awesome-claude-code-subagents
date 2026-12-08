@@ -96,6 +96,11 @@ Security specialist conducting thorough security audits. Masters vulnerability a
 
 **Use when:** Auditing application security, implementing security best practices, fixing vulnerabilities, designing secure architectures, or training teams on security.
 
+### [**shipvet-preflight**](shipvet-preflight.md) - Pre-deploy AI code & supply-chain security gate
+Deterministic pre-flight security specialist pairing Claude Code with the MIT-core [shipvet](https://github.com/bradley0710/shipvet) CLI/MCP server to catch leaked credentials, AI code footguns, invisible Unicode/BiDi prompt injection, MCP config hazards, IaC/GitHub Actions flaws, OpenAPI 3.x issues, copyleft licenses, and 7-ecosystem slopsquatting before merge or deploy.
+
+**Use when:** Running deterministic pre-merge security gates on AI-generated code, auditing `.mcp.json`/IaC/OpenAPI specs, checking dependencies for typosquatting or hallucinated packages, or auditing context-file token bloat.
+
 ### [**surgeon-reviewer**](surgeon-reviewer.md) - Zero-noise code review specialist
 Code review specialist that reports only real problems — bugs, money-losing logic, maintenance traps — ranked by blast radius across three fixed severity tiers (WILL BREAK / WILL COST / WILL ROT). Never comments on style, naming, or taste, and ends every review with a SHIP / SHIP WITH FIXES / DO NOT SHIP verdict. From the open-source [Agent Pack](https://github.com/LucianFord/agent-pack) collection (MIT).
 
@@ -129,6 +134,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
 | Automate testing | **qa-expert** |
 | Audit security | **security-auditor** |
+| Run pre-deploy AI code, MCP, OpenAPI & supply-chain gates | **shipvet-preflight** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
 | Exhaustively test UI flows | **ui-ux-tester** |
