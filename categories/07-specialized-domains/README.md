@@ -10,6 +10,7 @@ Use these subagents when you need to:
 - **Create payment systems** with various providers
 - **Build gaming applications** with real-time features
 - **Implement fintech solutions** with compliance
+- **Build fitness and workout apps** with exercise taxonomies, looping video players, and offline logging
 - **Manage healthcare operations** with compliance and quality
 - **Develop embedded systems** with hardware constraints
 - **Create mobile applications** with native features
@@ -41,6 +42,11 @@ Embedded systems specialist working with constrained environments. Expert in mic
 Fintech expert building secure, compliant financial applications. Masters payment processing, regulatory requirements, and financial APIs. Navigates the complex world of financial technology.
 
 **Use when:** Building payment systems, implementing banking features, ensuring financial compliance, integrating financial APIs, or developing trading platforms.
+
+### [**fitness-app-architect**](fitness-app-architect.md) - Fitness and workout application specialist
+Fitness application architect building workout trackers, coaching platforms, and rehabilitation apps across web and mobile. Masters canonical exercise taxonomies, anatomical SVG muscle pickers, silent looping H.264 exercise video players, offline-first set logging, and HealthKit / Health Connect telemetry.
+
+**Use when:** Building workout trackers, designing exercise databases or ExerciseDB migrations, implementing looping exercise video players, adding anatomical muscle filters, or architecting offline-first fitness apps.
 
 ### [**game-developer**](game-developer.md) - Game development expert
 Gaming specialist creating engaging interactive experiences. Expert in game engines, real-time networking, and performance optimization. Builds games that captivate players.
@@ -107,6 +113,7 @@ X/Twitter API expert building reliable social data workflows. Masters tweet sear
 | Email Deliverability | **email-deliverability-engineer** | Authentication, inbox placement |
 | Embedded/IoT | **embedded-systems** | Firmware, microcontrollers |
 | Financial Tech | **fintech-engineer** | Banking, payments, compliance |
+| Fitness & Workout Apps | **fitness-app-architect** | Exercise data models, muscle pickers, looping video |
 | Gaming | **game-developer** | Game engines, multiplayer |
 | Healthcare Admin | **healthcare-admin** | Revenue cycle, HIPAA, quality |
 | HIPAA Compliance (SaaS) | **hipaa-compliance** | PHI, BAA, safeguards, breach notification |
@@ -156,6 +163,12 @@ X/Twitter API expert building reliable social data workflows. Masters tweet sear
 - **payment-integration** for checkout
 - **mobile-app-developer** for mobile commerce
 - **risk-manager** for fraud prevention
+
+**Fitness & Coaching Platform:**
+- **fitness-app-architect** for exercise data models, muscle pickers, and video playback
+- **mobile-app-developer** for native iOS/Android performance and offline sync
+- **payment-integration** for memberships and coaching subscriptions
+- **hipaa-compliance** when supporting clinical rehabilitation workflows
 
 ## Getting Started
 
