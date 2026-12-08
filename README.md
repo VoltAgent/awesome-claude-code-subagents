@@ -6,7 +6,7 @@
 <br/>
 
 <div align="center">
-    <strong>The awesome collection of 161+ Claude Code subagents across 10 categories.</strong>
+    <strong>The awesome collection of 162+ Claude Code subagents across 10 categories.</strong>
     <br />
     <br />
 </div>
@@ -14,7 +14,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-161-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-162-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-claude-code-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-claude-code-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -213,6 +213,7 @@ Testing, security, and code quality experts.
 - [**powershell-security-hardening**](categories/04-quality-security/powershell-security-hardening.md) - PowerShell security hardening and compliance specialist
 - [**qa-expert**](categories/04-quality-security/qa-expert.md) - Test automation specialist
 - [**security-auditor**](categories/04-quality-security/security-auditor.md) - Security vulnerability expert
+- [**shipvet-preflight**](categories/04-quality-security/shipvet-preflight.md) - Pre-deploy AI code, slopsquatting, MCP config, OpenAPI, and license security gate powered by shipvet
 - [**surgeon-reviewer**](categories/04-quality-security/surgeon-reviewer.md) - Zero-noise code review with severity tiers and ship/no-ship verdict
 - [**test-automator**](categories/04-quality-security/test-automator.md) - Test automation framework expert
 - [**ui-ux-tester**](categories/04-quality-security/ui-ux-tester.md) - Exhaustive documented-flow UI tester
