@@ -268,6 +268,7 @@ Domain-specific technology experts.
 - [**email-deliverability-engineer**](categories/07-specialized-domains/email-deliverability-engineer.md) - Email deliverability specialist
 - [**embedded-systems**](categories/07-specialized-domains/embedded-systems.md) - Embedded and real-time systems expert
 - [**fintech-engineer**](categories/07-specialized-domains/fintech-engineer.md) - Financial technology specialist
+- [**fitness-app-architect**](categories/07-specialized-domains/fitness-app-architect.md) - Fitness and workout application architecture specialist
 - [**game-developer**](categories/07-specialized-domains/game-developer.md) - Game development expert
 - [**healthcare-admin**](categories/07-specialized-domains/healthcare-admin.md) - Healthcare administration specialist with 51 sub-agents covering revenue cycle, compliance, quality, clinical ops, health IT, and payer relations
 - [**hipaa-compliance**](categories/07-specialized-domains/hipaa-compliance.md) - HIPAA compliance specialist for healthcare SaaS vendors

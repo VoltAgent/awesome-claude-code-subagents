@@ -1,6 +1,6 @@
 {
   "name": "voltagent-domains",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Domain-specific technology experts - blockchain, fintech, gaming, IoT, payments, X/Twitter APIs",
   "author": {
     "name": "VoltAgent Community",
@@ -14,6 +14,7 @@
     "./email-deliverability-engineer.md",
     "./embedded-systems.md",
     "./fintech-engineer.md",
+    "./fitness-app-architect.md",
     "./game-developer.md",
     "./healthcare-admin.md",
     "./hipaa-compliance.md",
