@@ -334,6 +334,7 @@ Agent coordination and meta-programming.
 Research, search, and analysis specialists.
 
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
+- [**career-market-researcher**](categories/10-research-analysis/career-market-researcher.md) - Job market, visa sponsorship, and employer-stated salary analysis via [Tivrin Public MCP](https://tivrin.com/connector)
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist
