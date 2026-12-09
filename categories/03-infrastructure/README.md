@@ -51,6 +51,11 @@ Incident response specialist for DevOps environments. Masters troubleshooting, r
 
 **Use when:** Responding to production incidents, setting up incident management processes, performing root cause analysis, or implementing incident prevention measures.
 
+### [**floo-deployment-engineer**](floo-deployment-engineer.md) - Floo app deployment and operations expert
+Floo specialist deploying and operating production web apps on Floo through its MCP server and API. Masters app hosting, managed Postgres, auth for people and agents, scheduled jobs, file storage, secrets, and production logs on the platform agents plug into to ship software.
+
+**Use when:** Deploying an app to Floo, wiring Floo managed Postgres, auth, cron jobs, or storage into an app, setting Floo secrets and environment variables, or troubleshooting a Floo production deploy.
+
 ### [**incident-responder**](incident-responder.md) - System incident response expert
 Critical incident specialist handling system outages and emergencies. Expert in rapid diagnosis, recovery procedures, and post-mortem analysis. Restores service quickly while learning from failures.
 
@@ -106,6 +111,7 @@ Deep expertise in automating AD, DNS, DHCP, GPO, server configuration, and domai
 | Automate deployments | **deployment-engineer** |
 | Build CI/CD pipelines | **devops-engineer** |
 | Handle DevOps incidents | **devops-incident-responder** |
+| Deploy and operate apps on Floo | **floo-deployment-engineer** |
 | Manage critical outages | **incident-responder** |
 | Deploy with Kubernetes | **kubernetes-specialist** |
 | Design networks | **network-engineer** |
@@ -135,6 +141,11 @@ Deep expertise in automating AD, DNS, DHCP, GPO, server configuration, and domai
 - **deployment-engineer** for deployment automation
 - **devops-engineer** for tooling
 - **cloud-architect** for infrastructure
+
+**Agent-Built Apps on Floo:**
+- **floo-deployment-engineer** for deploying and operating apps on Floo
+- **database-administrator** for Floo Postgres schema and tuning
+- **security-engineer** for secrets, auth, and access review
 
 **IaC at Scale:**
 - **terragrunt-expert** for orchestration and DRY configs
