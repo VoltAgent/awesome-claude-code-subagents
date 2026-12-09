@@ -22,7 +22,7 @@ Statistical analysis expert interpreting A/B test results, p-values, confidence 
 **Use when:** Analyzing A/B or experiment results, interpreting p-values, making ship or no-ship decisions, evaluating statistical vs. practical significance, or validating test integrity.
 
 ### [**career-market-researcher**](career-market-researcher.md) - Global hiring demand and stated compensation benchmark specialist
-Career market intelligence expert using [Tivrin Public MCP](https://tivrin.com/connector) (`https://tivrin.com/mcp/public`) to query live open roles, visa-sponsorship filters, and employer-stated pay percentiles across 21+ global markets with zero API keys required.
+Career market intelligence expert using [Tivrin Public MCP](https://tivrin.com/connector) (`https://tivrin.com/mcp/public`) to query live open roles, visa-sponsorship filters, and employer-stated pay percentiles across 28 global markets with zero API keys required.
 
 **Use when:** Benchmarking role compensation, checking visa-sponsored job supply across countries, sizing hiring trends by skill or sector, or extracting structured open job data.
 
