@@ -21,6 +21,11 @@ Statistical analysis expert interpreting A/B test results, p-values, confidence 
 
 **Use when:** Analyzing A/B or experiment results, interpreting p-values, making ship or no-ship decisions, evaluating statistical vs. practical significance, or validating test integrity.
 
+### [**career-market-researcher**](career-market-researcher.md) - Global hiring demand and stated compensation benchmark specialist
+Career market intelligence expert using [Tivrin Public MCP](https://tivrin.com/connector) (`https://tivrin.com/mcp/public`) to query live open roles, visa-sponsorship filters, and employer-stated pay percentiles across 28 global markets with zero API keys required.
+
+**Use when:** Benchmarking role compensation, checking visa-sponsored job supply across countries, sizing hiring trends by skill or sector, or extracting structured open job data.
+
 ### [**cohort-analysis**](cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 Retention analysis expert understanding how user groups behave over time. Diagnoses retention curve shapes, identifies activation metrics (the "Aha Moment"), and tracks whether product improvements are actually moving retention numbers.
 
@@ -76,6 +81,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Analyze A/B test results | **ab-test-analysis** |
+| Benchmark hiring supply & stated pay | **career-market-researcher** |
 | Analyze user retention | **cohort-analysis** |
 | Challenge assumptions from scratch | **first-principles-thinking** |
 | Deep topic research | **research-analyst** |
@@ -90,6 +96,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 ## Common Research Patterns
 
 **Market Intelligence:**
+- **career-market-researcher** for global hiring demand & stated salaries
 - **market-researcher** for market analysis
 - **competitive-analyst** for competitor insights
 - **trend-analyst** for future directions
