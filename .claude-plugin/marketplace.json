@@ -29,9 +29,9 @@
       "name": "voltagent-infra",
       "source": "./categories/03-infrastructure",
       "description": "DevOps, cloud, and deployment specialists - Kubernetes, Terraform, AWS, Azure, GCP, and SRE",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "infrastructure",
-      "keywords": ["devops", "docker", "kubernetes", "terraform", "aws", "azure", "gcp", "sre", "cloud"]
+      "keywords": ["devops", "docker", "kubernetes", "terraform", "aws", "azure", "gcp", "sre", "cloud", "floo"]
     },
     {
       "name": "voltagent-qa-sec",
