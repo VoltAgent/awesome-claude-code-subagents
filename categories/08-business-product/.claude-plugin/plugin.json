@@ -1,6 +1,6 @@
 {
   "name": "voltagent-biz",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Product, legal, and business specialists - product strategy, licensing, project management, UX research",
   "author": {
     "name": "VoltAgent Community",
@@ -9,6 +9,7 @@
   "repository": "https://github.com/VoltAgent/awesome-claude-code-subagents",
   "license": "MIT",
   "agents": [
+    "./aeo-visibility-auditor.md",
     "./assumption-mapping.md",
     "./backlog-grooming.md",
     "./business-analyst.md",
