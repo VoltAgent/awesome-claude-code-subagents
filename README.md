@@ -286,6 +286,7 @@ Domain-specific technology experts.
 
 Product management and business analysis.
 
+- [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.md) - Answer Engine Optimization (AEO) and AI search citation specialist
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.md) - Product assumption risk and validation specialist
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.md) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.md) - Requirements specialist
