@@ -186,6 +186,7 @@ DevOps, cloud, and deployment specialists.
 - [**kubernetes-specialist**](categories/03-infrastructure/kubernetes-specialist.md) - Container orchestration master
 - [**network-engineer**](categories/03-infrastructure/network-engineer.md) - Network infrastructure specialist
 - [**platform-engineer**](categories/03-infrastructure/platform-engineer.md) - Platform architecture expert
+- [**production-debugger**](categories/03-infrastructure/production-debugger.md) - Production observability, trace correlation, and regression debugging specialist
 - [**security-engineer**](categories/03-infrastructure/security-engineer.md) - Infrastructure security specialist
 - [**sre-engineer**](categories/03-infrastructure/sre-engineer.md) - Site reliability engineering expert
 - [**terraform-engineer**](categories/03-infrastructure/terraform-engineer.md) - Infrastructure as Code expert

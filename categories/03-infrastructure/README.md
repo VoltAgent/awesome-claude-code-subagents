@@ -71,6 +71,11 @@ Platform specialist building internal developer platforms. Creates self-service 
 
 **Use when:** Building internal platforms, creating developer portals, implementing platform engineering, standardizing infrastructure, or improving developer productivity.
 
+### [**production-debugger**](production-debugger.md) - Production observability and regression debugging specialist
+Production debugging specialist that correlates grouped errors, stack frames, suspect commits, distributed traces, and structured logs with local source code. Connects to the hosted [LogBrew MCP server](https://github.com/LogBrewCo/mcp) (`https://logbrew.co/mcp`) when configured, and also runs against pasted stack traces and service logs.
+
+**Use when:** Investigating production 500 errors, isolating release regressions, tracing slow requests across services, scoping affected users, or verifying post-deploy fixes.
+
 ### [**security-engineer**](security-engineer.md) - Infrastructure security specialist
 Security expert protecting infrastructure and applications. Masters security hardening, compliance, and threat prevention. Implements defense-in-depth strategies across all layers.
 
@@ -110,6 +115,7 @@ Deep expertise in automating AD, DNS, DHCP, GPO, server configuration, and domai
 | Deploy with Kubernetes | **kubernetes-specialist** |
 | Design networks | **network-engineer** |
 | Build developer platforms | **platform-engineer** |
+| Debug production errors and regressions | **production-debugger** |
 | Secure infrastructure | **security-engineer** |
 | Implement SRE practices | **sre-engineer** |
 | Write infrastructure code | **terraform-engineer** |
@@ -145,6 +151,7 @@ Deep expertise in automating AD, DNS, DHCP, GPO, server configuration, and domai
 **Incident Management:**
 - **incident-responder** for critical incidents
 - **devops-incident-responder** for DevOps issues
+- **production-debugger** for telemetry correlation and regression diagnosis
 - **sre-engineer** for prevention
 - **security-engineer** for security incidents
 
