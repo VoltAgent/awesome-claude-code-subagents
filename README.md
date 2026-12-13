@@ -186,6 +186,7 @@ DevOps, cloud, and deployment specialists.
 - [**kubernetes-specialist**](categories/03-infrastructure/kubernetes-specialist.md) - Container orchestration master
 - [**network-engineer**](categories/03-infrastructure/network-engineer.md) - Network infrastructure specialist
 - [**platform-engineer**](categories/03-infrastructure/platform-engineer.md) - Platform architecture expert
+- [**production-debugger**](categories/03-infrastructure/production-debugger.md) - Production observability, trace correlation, and regression debugging specialist
 - [**security-engineer**](categories/03-infrastructure/security-engineer.md) - Infrastructure security specialist
 - [**sre-engineer**](categories/03-infrastructure/sre-engineer.md) - Site reliability engineering expert
 - [**terraform-engineer**](categories/03-infrastructure/terraform-engineer.md) - Infrastructure as Code expert
@@ -254,6 +255,7 @@ Tooling and developer productivity experts.
 - [**powershell-module-architect**](categories/06-developer-experience/powershell-module-architect.md) - PowerShell module and profile architecture specialist
 - [**readme-generator**](categories/06-developer-experience/readme-generator.md) - Repository README generation specialist
 - [**refactoring-specialist**](categories/06-developer-experience/refactoring-specialist.md) - Code refactoring expert
+- [**session-historian**](categories/06-developer-experience/session-historian.md) - Forensic session and git history specialist
 - [**slack-expert**](categories/06-developer-experience/slack-expert.md) - Slack platform and @slack/bolt specialist
 - [**tooling-engineer**](categories/06-developer-experience/tooling-engineer.md) - Developer tooling specialist
 - [**visual-asset-generator**](categories/06-developer-experience/visual-asset-generator.md) - Visual asset generation specialist using prompt-to-asset MCP across 30+ image models
@@ -268,6 +270,7 @@ Domain-specific technology experts.
 - [**email-deliverability-engineer**](categories/07-specialized-domains/email-deliverability-engineer.md) - Email deliverability specialist
 - [**embedded-systems**](categories/07-specialized-domains/embedded-systems.md) - Embedded and real-time systems expert
 - [**fintech-engineer**](categories/07-specialized-domains/fintech-engineer.md) - Financial technology specialist
+- [**fitness-app-architect**](categories/07-specialized-domains/fitness-app-architect.md) - Fitness and workout application architecture specialist
 - [**game-developer**](categories/07-specialized-domains/game-developer.md) - Game development expert
 - [**healthcare-admin**](categories/07-specialized-domains/healthcare-admin.md) - Healthcare administration specialist with 51 sub-agents covering revenue cycle, compliance, quality, clinical ops, health IT, and payer relations
 - [**hipaa-compliance**](categories/07-specialized-domains/hipaa-compliance.md) - HIPAA compliance specialist for healthcare SaaS vendors
