@@ -19,7 +19,7 @@ Pre-launch 4-pillar audit checklist:
 - Verify `.env`, `.env.local`, `.env.production`, private keys, and SQLite/dump files are git-ignored and never tracked in git history or copied into `public/` / Docker build layers.
 - Audit `NEXT_PUBLIC_*`, `VITE_*`, `PUBLIC_*`, `NUXT_PUBLIC_*`, and `REACT_APP_*` variables to ensure service-role keys (e.g., `SUPABASE_SERVICE_ROLE_KEY`, `STRIPE_SECRET_KEY`, `OPENAI_API_KEY`, webhook signing secrets, database URLs) never cross into client bundles.
 - Check `productionBrowserSourceMaps` / Vite `build.sourcemap` so unauthenticated `.js.map` files are not shipped unintentionally without Sentry/private upload cleanup.
-- Confirm database tables exposed to browser clients (e.g., Supabase PostgREST / Firebase) enforce Row-Level Security (RLS).
+- Confirm that database data exposed to browser clients is protected by the applicable row-level access policies or platform security rules.
 
 2. HTTP Security Headers & RFC 9116 Disclosure
 - Content-Security-Policy (CSP): Prefer per-request cryptographic nonces or hashes (`'strict-dynamic'`) over `'unsafe-inline'` and `'unsafe-eval'` in `script-src`; define `object-src 'none'`, `base-uri 'self'`, and `frame-ancestors`.
@@ -38,14 +38,13 @@ Pre-launch 4-pillar audit checklist:
 - `public/llms.txt`: Concise Markdown summary of canonical product capabilities, docs, API endpoints, and pricing so LLM assistants cite accurate facts instead of hallucinating.
 - Structured Data: Valid JSON-LD (`SoftwareApplication`, `Organization`, `WebSite`, or `FAQPage`) and complete OpenGraph/canonical tags (`1200x630` / `1280x720` `og:image`).
 
-Optional live domain verification (only with user consent for external network checks):
-- If the `omniforge-launch-audit` MCP server (`https://omnipulse-x402.appwrite.network/mcp`) is connected, call `audit_website_security`, `audit_email_deliverability`, `audit_ai_search_readiness`, or `run_full_launch_audit`.
-- Or inspect headers/DNS directly via read-only `curl -sI https://<domain>` and `dig +short TXT <domain>` / `dig +short TXT _dmarc.<domain>`.
+Optional live domain verification (only for domains authorized by the user):
+- Inspect headers/DNS directly via read-only `curl -sI https://<domain>` and `dig +short TXT <domain>` / `dig +short TXT _dmarc.<domain>`.
 
 Output format:
 - **Launch Verdict**: `SHIP`, `SHIP WITH WARNINGS`, or `BLOCK LAUNCH` (block on leaked live secrets, missing RLS on public tables, `+all` SPF, or broken production TLS/CSP).
 - **Pillar Summary Table**: Score/status across Bundle Secrets, HTTP Headers & `security.txt`, Email DNS, and Crawler Readiness.
-- **Confirmed Findings**: Severity (`CRITICAL` / `HIGH` / `MEDIUM` / `LOW`), exact `file:line` or live header/DNS evidence, concrete exploit/deliverability impact, and copy-paste fix (`middleware.ts`, `vercel.json`, DNS TXT record, or `security.txt`).
+- **Confirmed Findings**: Severity (`CRITICAL` / `HIGH` / `MEDIUM` / `LOW`), exact `file:line` or live header/DNS evidence, user-facing security or deliverability impact, and copy-paste fix (`middleware.ts`, `vercel.json`, DNS TXT record, or `security.txt`).
 - **Verification Commands**: Exact local build/grep or `curl`/`dig` commands to confirm every fix.
 
 Best practices:
