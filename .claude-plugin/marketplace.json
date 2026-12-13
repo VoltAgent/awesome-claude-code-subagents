@@ -29,7 +29,7 @@
       "name": "voltagent-infra",
       "source": "./categories/03-infrastructure",
       "description": "DevOps, cloud, and deployment specialists - Kubernetes, Terraform, AWS, Azure, GCP, and SRE",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "infrastructure",
       "keywords": ["devops", "docker", "kubernetes", "terraform", "aws", "azure", "gcp", "sre", "cloud"]
     },
@@ -53,7 +53,7 @@
       "name": "voltagent-dev-exp",
       "source": "./categories/06-developer-experience",
       "description": "Tooling and developer productivity experts - CLI tools, documentation, README generation, and DX optimization",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "category": "tooling",
       "keywords": ["developer-experience", "cli", "documentation", "readme", "tooling", "build", "dx"]
     },

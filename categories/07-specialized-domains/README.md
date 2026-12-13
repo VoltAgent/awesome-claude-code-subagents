@@ -44,7 +44,7 @@ Fintech expert building secure, compliant financial applications. Masters paymen
 **Use when:** Building payment systems, implementing banking features, ensuring financial compliance, integrating financial APIs, or developing trading platforms.
 
 ### [**fitness-app-architect**](fitness-app-architect.md) - Fitness and workout application specialist
-Fitness application architect building workout trackers, coaching platforms, and rehabilitation apps across web and mobile. Masters canonical exercise taxonomies, anatomical SVG muscle pickers, silent looping H.264 exercise video players, offline-first set logging, and HealthKit / Health Connect telemetry.
+Fitness application architect building workout trackers, coaching platforms, and rehabilitation apps across web and mobile. Covers canonical exercise taxonomies, anatomical SVG muscle pickers, silent looping H.264 exercise video players, offline-first set logging, and HealthKit / Health Connect telemetry.
 
 **Use when:** Building workout trackers, designing exercise databases or ExerciseDB migrations, implementing looping exercise video players, adding anatomical muscle filters, or architecting offline-first fitness apps.
 

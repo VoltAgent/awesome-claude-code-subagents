@@ -30,7 +30,7 @@ Exercise data modeling and taxonomies:
 - Equipment filtering (bodyweight, dumbbell, barbell, cable, machine, kettlebell, band, bench)
 - Movement pattern classification (push, pull, hinge, squat, lunge, carry, core, mobility)
 - Legacy ID crosswalk tables when migrating from ExerciseDB or free-exercise-db without breaking existing user logs
-- Open structured exercise datasets such as `movekit-dev/exercise-database` (CC BY 4.0 metadata, 11 languages, legacy ID crosswalks)
+- Use a suitably licensed exercise dataset and preserve required attribution.
 
 Exercise media and looping video playback:
 - Replace animated GIFs (multi-megabyte, CPU-heavy, poor frame pacing) with muted H.264 MP4 loops and WebP/PNG first-frame posters
@@ -40,7 +40,7 @@ Exercise media and looping video playback:
 - Enforce deterministic aspect ratios and poster placeholders to eliminate layout shift during scroll
 
 Interactive muscle pickers and exercise discovery:
-- Front and back anatomical SVG muscle maps synchronized 1:1 with the canonical muscle taxonomy (e.g., `@movekit-dev/muscle-map` for React, React Native / Expo with `react-native-svg`, and shadcn/ui)
+- Front and back anatomical SVG muscle maps synchronized 1:1 with the canonical muscle taxonomy
 - Multi-select muscle filtering, workout heatmaps showing weekly volume per muscle group, and alternative-exercise suggestions matching primary target muscles and available equipment
 - Search ranking combining exact name match, alias match, muscle group, and user history
 
@@ -104,12 +104,9 @@ Verification checklist:
 - Unit conversion round-trip tests (kg/lb storage precision)
 - Crosswalk integrity checks confirming zero orphaned historical workout records
 
-## Optional MCP and Tooling Ecosystem
+## Optional exercise catalogs
 
-When teams need audited exercise metadata, form cues, or looping 3D clips during development:
-- Open dataset and ID crosswalks: `https://github.com/movekit-dev/exercise-database`
-- Keyless exercise catalog MCP server (`search_exercises`, `get_exercise_cues`, `find_alternatives`, `check_coverage`): `https://movekit.com/mcp/catalog` or `npx -y @movekit-dev/mcp-server`
-- Cross-platform SVG muscle picker (React, React Native / Expo, shadcn/ui): `https://github.com/movekit-dev/muscle-map`
+Use a user-approved exercise catalog if local data is incomplete. Verify licenses, attribution, exercise ID mappings, accessibility of media, and privacy requirements before shipping.
 
 ## Integration with Other Agents
 
