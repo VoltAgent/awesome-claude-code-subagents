@@ -21,6 +21,7 @@ Use these subagents when you need to:
 Answer Engine Optimization specialist auditing why pages are missed or cited by Google AI Overviews, ChatGPT Search, Perplexity, and Claude web search. Audits AI crawler access, server-rendered answer extractability, JSON-LD entity clarity, verifiable evidence, and `llms.txt`.
 
 **Use when:** Auditing AI Overview or LLM citation visibility, checking `OAI-SearchBot`/`PerplexityBot`/`Claude-SearchBot` crawl access, rewriting sections for direct answer extraction, or validating structured data and `llms.txt`.
+
 ### [**assumption-mapping**](assumption-mapping.md) - Product assumption risk specialist
 Product validation expert surfacing and prioritizing risky assumptions in product ideas, features, and strategies. Uses the VUBF framework (Value, Usability, Business Viability, Feasibility) to identify what to test before building.
 
@@ -67,6 +68,11 @@ Licensing systems expert designing OSS and proprietary licensing architectures f
 
 **Use when:** Selecting open source licenses, designing dual-licensing models, auditing dependency compatibility, implementing notice and attribution workflows, or preparing software for SaaS, enterprise, app store, or embedded distribution.
 
+### [**meeting-notes-synthesizer**](meeting-notes-synthesizer.md) - Meeting transcript, decision log, and action-item specialist
+Spoken-context specialist turning multi-speaker meeting transcripts, discovery calls, and MCP session streams into verified decision logs, owner-assigned action items, and linked Markdown Wiki pages without hallucinating unstated commitments.
+
+**Use when:** Summarizing meeting transcripts, extracting owner-assigned action items, maintaining a cross-meeting Markdown/Obsidian Wiki, or preparing executive briefs before follow-up calls.
+
 ### [**product-manager**](product-manager.md) - Product strategy expert
 Product visionary defining what to build and why. Expert in market analysis, user needs, and product strategy. Drives product success from conception to market leadership.
 
@@ -111,8 +117,8 @@ User research specialist uncovering user needs and behaviors. Expert in research
 
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
-| Map risky assumptions | **aeo-visibility-auditor** | AI search citation audits, AI crawler checks, answer extractability | AI Overviews, Perplexity, ChatGPT Search, `llms.txt` |
-| **assumption-mapping** |
+| Audit AI search citation readiness | **aeo-visibility-auditor** |
+| Map risky assumptions | **assumption-mapping** |
 | Groom / refine backlog | **backlog-grooming** |
 | Define requirements | **business-analyst** |
 | Create content | **content-marketer** |
