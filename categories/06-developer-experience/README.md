@@ -82,7 +82,7 @@ Refactoring master improving code structure without changing behavior. Expert in
 **Use when:** Refactoring complex code, eliminating code smells, implementing design patterns, improving code structure, or preparing code for new features.
 
 ### [**session-historian**](session-historian.md) - Session archaeology and past-fix recovery specialist
-Forensic specialist recovering prior engineering decisions, reverted attempts, recurring command failures, and project conventions from git history and local agent transcript logs. Verifies every historical finding against current files before making changes.
+Forensic specialist recovering prior engineering decisions, reverted attempts, recurring command failures, and project conventions from git history and local agent transcript logs. Verifies every historical finding against current files before reporting them.
 
 **Use when:** Starting unfamiliar refactors, diagnosing recurring build or test errors, checking why a file is shaped a certain way, or verifying prior team decisions across past coding sessions.
 
