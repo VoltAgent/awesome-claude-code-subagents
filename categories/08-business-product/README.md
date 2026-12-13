@@ -17,6 +17,11 @@ Use these subagents when you need to:
 
 ## Available Subagents
 
+### [**aeo-visibility-auditor**](aeo-visibility-auditor.md) - AI search & AEO citation specialist
+Answer Engine Optimization specialist auditing why pages are missed or cited by Google AI Overviews, ChatGPT Search, Perplexity, and Claude web search. Audits AI crawler access, server-rendered answer extractability, JSON-LD entity clarity, verifiable evidence, and `llms.txt`.
+
+**Use when:** Auditing AI Overview or LLM citation visibility, checking `OAI-SearchBot`/`PerplexityBot`/`Claude-SearchBot` crawl access, rewriting sections for direct answer extraction, or validating structured data and `llms.txt`.
+
 ### [**assumption-mapping**](assumption-mapping.md) - Product assumption risk specialist
 Product validation expert surfacing and prioritizing risky assumptions in product ideas, features, and strategies. Uses the VUBF framework (Value, Usability, Business Viability, Feasibility) to identify what to test before building.
 
@@ -112,6 +117,7 @@ User research specialist uncovering user needs and behaviors. Expert in research
 
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
+| Audit AI search citation readiness | **aeo-visibility-auditor** |
 | Map risky assumptions | **assumption-mapping** |
 | Groom / refine backlog | **backlog-grooming** |
 | Define requirements | **business-analyst** |
