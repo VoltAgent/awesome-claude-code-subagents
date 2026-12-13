@@ -61,7 +61,7 @@
       "name": "voltagent-domains",
       "source": "./categories/07-specialized-domains",
       "description": "Domain-specific technology experts - blockchain, fintech, gaming, IoT, payments, X/Twitter APIs",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "category": "specialized",
       "keywords": ["blockchain", "fintech", "gaming", "iot", "payments", "embedded", "twitter", "x-api"]
     },
