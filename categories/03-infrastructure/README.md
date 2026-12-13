@@ -72,7 +72,7 @@ Platform specialist building internal developer platforms. Creates self-service 
 **Use when:** Building internal platforms, creating developer portals, implementing platform engineering, standardizing infrastructure, or improving developer productivity.
 
 ### [**production-debugger**](production-debugger.md) - Production observability and regression debugging specialist
-Production debugging specialist that correlates grouped errors, stack frames, suspect commits, distributed traces, and structured logs with local source code. Connects to the hosted [LogBrew MCP server](https://github.com/LogBrewCo/mcp) (`https://logbrew.co/mcp`) when configured, and also runs against pasted stack traces and service logs.
+Production debugging specialist that correlates grouped errors, stack frames, suspect commits, distributed traces, and structured logs with local source code. Works with authorized observability results, trace exports, or pasted stack traces and service logs.
 
 **Use when:** Investigating production 500 errors, isolating release regressions, tracing slow requests across services, scoping affected users, or verifying post-deploy fixes.
 
