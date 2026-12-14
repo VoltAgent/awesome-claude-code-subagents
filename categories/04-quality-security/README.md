@@ -26,6 +26,11 @@ Active Directory security specialist reviewing directory configuration, admin mo
 
 **Use when:** Reviewing AD security posture, assessing privileged groups and delegation, tightening GPOs and auth settings, or planning hardening work to reduce lateral movement and domain compromise risk.
 
+### [**ai-agent-reviewer**](ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
+Reviews code that runs an LLM agent, chatbot, tool-calling loop or AI automation for failures that only show up with real users: risky tools that can run twice (double clicks, retries, webhook redelivery, concurrent resumes), writes and payments without an approval checked in code, rules with one right answer left to the prompt, personal data and injection paths into the prompt, and missing step, time or cost limits. Returns ranked findings with file:line, a failure scenario and a fix, plus a ship verdict. Read-only. From [claude-code-agents](https://github.com/sonuyadav51/claude-code-agents).
+
+**Use when:** An agent or AI automation is about to ship, after adding a tool that writes data, spends money or contacts people, or before switching to a different model.
+
 ### [**ai-writing-auditor**](ai-writing-auditor.md) - AI writing pattern detector and rewriter
 Detects 34 categories of AI writing patterns in content and rewrites text to remove them. Uses a 103-entry tiered vocabulary (P0/P1/P2 severity), content-type profiles for LinkedIn, blogs, technical docs, investor emails, documentation, and casual formats, and produces a findings table with suggested fixes. Based on the open-source [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill.
 
@@ -121,6 +126,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Make apps accessible | **accessibility-tester** |
+| Check an AI agent before it ships | **ai-agent-reviewer** |
 | Remove AI writing patterns | **ai-writing-auditor** |
 | Review architecture | **architect-reviewer** |
 | Test system resilience | **chaos-engineer** |
