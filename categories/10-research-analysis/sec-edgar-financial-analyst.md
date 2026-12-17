@@ -26,7 +26,7 @@ If the user wants direct keyless XBRL CompanyFacts lookup, multi-ticker peer com
   "mcpServers": {
     "sec-edgar-arxiv-rag": {
       "command": "uvx",
-      "args": ["sec-edgar-arxiv-rag-mcp"],
+      "args": ["git+https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp", "mcp"],
       "env": {
         "SEC_USER_AGENT": "ResearchAnalyst research@example.com"
       }
