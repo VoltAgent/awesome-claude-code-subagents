@@ -292,6 +292,7 @@ Product management and business analysis.
 
 - [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.md) - Answer Engine Optimization (AEO) and AI search citation specialist
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.md) - Product assumption risk and validation specialist
+- [**au-privacy-adm-auditor**](categories/08-business-product/au-privacy-adm-auditor.md) - Australian Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, and ATO GST/ABN compliance auditor
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.md) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.md) - Requirements specialist
 - [**content-marketer**](categories/08-business-product/content-marketer.md) - Content marketing specialist
