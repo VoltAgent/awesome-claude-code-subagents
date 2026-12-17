@@ -41,6 +41,11 @@ Search optimization expert finding needles in information haystacks. Masters adv
 
 **Use when:** Finding specific information, optimizing search queries, discovering new sources, conducting systematic searches, or retrieving obscure data.
 
+### [**sec-edgar-financial-analyst**](sec-edgar-financial-analyst.md) - US-GAAP SEC EDGAR filing and XBRL fundamental analysis specialist
+Financial filing specialist dissecting primary Form 10-K, 10-Q, and 8-K disclosures, normalizing multi-period US-GAAP XBRL fundamentals, and benchmarking peer companies. Works with local/pasted filings, `sec.gov` fetches, or optional keyless [`sec-edgar-arxiv-rag-mcp`](https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp) integration.
+
+**Use when:** Analyzing 10-K/10-Q/8-K filings, comparing GAAP fundamentals and cash conversion across peer tickers, auditing MD&A and footnotes, or flagging GAAP vs. non-GAAP divergences.
+
 ### [**trend-analyst**](trend-analyst.md) - Emerging trends and forecasting expert
 Trend identification specialist spotting patterns before they become obvious. Expert in trend analysis, future forecasting, and weak signal detection. Helps organizations stay ahead of change.
 
@@ -86,6 +91,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | Pressure-test product ideas | **project-idea-validator** |
 | Analyze data patterns | **data-researcher** |
 | Search scientific papers | **scientific-literature-researcher** |
+| Analyze SEC 10-K/10-Q filings and XBRL peers | **sec-edgar-financial-analyst** |
 
 ## Common Research Patterns
 
