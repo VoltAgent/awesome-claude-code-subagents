@@ -1,6 +1,6 @@
 {
   "name": "voltagent-research",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Research, search, and analysis specialists - market research, competitive analysis, trend forecasting, and idea validation",
   "author": {
     "name": "VoltAgent Community",
@@ -19,6 +19,7 @@
     "./research-analyst.md",
     "./scientific-literature-researcher.md",
     "./search-specialist.md",
+    "./sec-edgar-financial-analyst.md",
     "./trend-analyst.md"
   ]
 }
