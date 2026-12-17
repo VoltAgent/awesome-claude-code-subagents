@@ -27,6 +27,11 @@ Product validation expert surfacing and prioritizing risky assumptions in produc
 
 **Use when:** Starting a new product or feature, de-risking ideas before sprint commitment, identifying which assumptions to validate first, or building a lightweight experiment plan.
 
+### [**au-privacy-adm-auditor**](au-privacy-adm-auditor.md) - Australian Privacy Act & ADM compliance auditor
+Australian compliance engineering specialist auditing AI workflows and public privacy policies against Privacy Act 1988 (Cth) APP 1.7-1.9 Automated Decision-Making disclosure duties (commenced 10 December 2026), APP 8 cross-border controls, ATO ABN/10% GST rules, and state call-recording statutes.
+
+**Use when:** Auditing Australian AI workflows for APP 1.7-1.9 disclosure triggers, separating storage vs inference residency under APP 8, verifying deterministic ATO ABN/GST checks, or checking Australian call-recording consent boundaries.
+
 ### [**backlog-grooming**](backlog-grooming.md) - Backlog refinement specialist
 Agile backlog expert keeping product backlogs healthy — well-estimated, well-defined, prioritized, and sprint-ready. Runs grooming sessions, enforces story readiness, and eliminates zombie tickets.
 
@@ -119,6 +124,7 @@ User research specialist uncovering user needs and behaviors. Expert in research
 |-------------------|-------------------|
 | Audit AI search citation readiness | **aeo-visibility-auditor** |
 | Map risky assumptions | **assumption-mapping** |
+| Audit Australian Privacy Act APP 1.7-1.9 & AI compliance | **au-privacy-adm-auditor** |
 | Groom / refine backlog | **backlog-grooming** |
 | Define requirements | **business-analyst** |
 | Create content | **content-marketer** |
