@@ -26,6 +26,9 @@ Active Directory security specialist reviewing directory configuration, admin mo
 
 **Use when:** Reviewing AD security posture, assessing privileged groups and delegation, tightening GPOs and auth settings, or planning hardening work to reduce lateral movement and domain compromise risk.
 
+### [**agent-skill-auditor**](agent-skill-auditor.md) - AI agent skill & MCP security auditor
+Security specialist for vetting third-party `SKILL.md`, `CLAUDE.md`, `.cursorrules`, and `mcp.json` configurations before installation. Detects hidden Unicode/HTML prompt injection, `.env`/SSH/wallet exfiltration, pipe-to-shell payloads, and MCP supply-chain risks.
+
 ### [**ai-writing-auditor**](ai-writing-auditor.md) - AI writing pattern detector and rewriter
 Detects 34 categories of AI writing patterns in content and rewrites text to remove them. Uses a 103-entry tiered vocabulary (P0/P1/P2 severity), content-type profiles for LinkedIn, blogs, technical docs, investor emails, documentation, and casual formats, and produces a findings table with suggested fixes. Based on the open-source [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill.
 
