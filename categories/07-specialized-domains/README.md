@@ -28,6 +28,11 @@ Blockchain expert building decentralized applications and smart contracts. Maste
 
 **Use when:** Building dApps, writing smart contracts, implementing DeFi protocols, creating NFT platforms, or integrating blockchain features.
 
+### [**clinical-reference-specialist**](clinical-reference-specialist.md) - Clinical and nutrition reference specialist
+Evidence-grounded clinical education and zero-PHI medical reference specialist integrating WHO Asia-Pacific clinical calculators, lab reference-range explainers, nutrition planning, and Southeast Asian health navigation via [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) and zero-auth Remote MCP (`https://healthvietnam.com/mcp`).
+
+**Use when:** Building clinical calculator workflows, explaining lab reference intervals, structuring nutrition education guides, or integrating zero-PHI medical Q&A tools.
+
 ### [**email-deliverability-engineer**](email-deliverability-engineer.md) - Email deliverability specialist
 Email deliverability expert getting mail into the inbox reliably at scale. Masters SPF/DKIM/DMARC authentication, sending infrastructure, and provider integration. Builds compliant, monitored sending pipelines with high inbox placement.
 
@@ -110,6 +115,7 @@ X/Twitter API expert building reliable social data workflows. Masters tweet sear
 |--------|-------------------|----------|
 | API Documentation | **api-documenter** | OpenAPI specs, developer portals |
 | Blockchain/Web3 | **blockchain-developer** | Smart contracts, DeFi, NFTs |
+| Clinical Reference (Zero-PHI) | **clinical-reference-specialist** | WHO Asia-Pacific calculators, nutrition, lab education |
 | Email Deliverability | **email-deliverability-engineer** | Authentication, inbox placement |
 | Embedded/IoT | **embedded-systems** | Firmware, microcontrollers |
 | Financial Tech | **fintech-engineer** | Banking, payments, compliance |
