@@ -1,6 +1,6 @@
 {
   "name": "voltagent-biz",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Product, legal, and business specialists - product strategy, licensing, project management, UX research",
   "author": {
     "name": "VoltAgent Community",
@@ -13,6 +13,7 @@
     "./assumption-mapping.md",
     "./backlog-grooming.md",
     "./business-analyst.md",
+    "./compensation-benchmark-analyst.md",
     "./content-marketer.md",
     "./content-quality-editor.md",
     "./customer-success-manager.md",

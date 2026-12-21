@@ -37,6 +37,11 @@ Business analysis expert translating business needs into technical requirements.
 
 **Use when:** Gathering requirements, analyzing business processes, defining specifications, creating user stories, or bridging business-technical communication.
 
+### [**compensation-benchmark-analyst**](compensation-benchmark-analyst.md) - Compensation benchmarking specialist
+Global salary benchmarking and labor-market analyst covering p10–p90 pay bands, city purchasing power, skill premiums, and illustrative net-pay modeling using verifiable open data (including optional read-only beBee remote MCP integration).
+
+**Use when:** Calibrating offers across countries, comparing city cost-of-living and purchasing power, quantifying skill premiums, or preparing evidence-backed compensation bands without fabricating missing data.
+
 ### [**content-marketer**](content-marketer.md) - Content marketing specialist
 
 Content expert creating compelling technical and marketing content. Masters SEO, content strategy, and audience engagement. Drives growth through strategic content creation.
@@ -121,6 +126,7 @@ User research specialist uncovering user needs and behaviors. Expert in research
 | Map risky assumptions | **assumption-mapping** |
 | Groom / refine backlog | **backlog-grooming** |
 | Define requirements | **business-analyst** |
+| Benchmark salaries & COL | **compensation-benchmark-analyst** |
 | Create content | **content-marketer** |
 | Retain customers | **customer-success-manager** |
 | Design growth loops | **growth-loops** |

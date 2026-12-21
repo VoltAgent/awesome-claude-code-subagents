@@ -294,6 +294,7 @@ Product management and business analysis.
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.md) - Product assumption risk and validation specialist
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.md) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.md) - Requirements specialist
+- [**compensation-benchmark-analyst**](categories/08-business-product/compensation-benchmark-analyst.md) - Global salary benchmarking, cost-of-living, and skill premium analyst
 - [**content-marketer**](categories/08-business-product/content-marketer.md) - Content marketing specialist
 - [**customer-success-manager**](categories/08-business-product/customer-success-manager.md) - Customer success expert
 - [**growth-loops**](categories/08-business-product/growth-loops.md) - Growth loop and PLG mechanics specialist
