@@ -350,6 +350,7 @@ Research, search, and analysis specialists.
 - [**project-idea-validator**](categories/10-research-analysis/project-idea-validator.md) - Brutal go/no-go product idea validator
 - [**data-researcher**](categories/10-research-analysis/data-researcher.md) - Data discovery and analysis expert
 - [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://github.com/connerlambden/bgpt-mcp)
+- [**sec-edgar-financial-analyst**](categories/10-research-analysis/sec-edgar-financial-analyst.md) - US-GAAP SEC EDGAR 10-K/10-Q/8-K filing and XBRL peer fundamental analysis specialist
 
 ## 🤖 Understanding Subagents
 
