@@ -1,6 +1,6 @@
 {
   "name": "voltagent-qa-sec",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "Testing, security, and code quality experts - code review, penetration testing, QA automation, and UI flow validation",
   "author": {
     "name": "VoltAgent Community",
@@ -26,6 +26,7 @@
     "./powershell-security-hardening.md",
     "./qa-expert.md",
     "./security-auditor.md",
+    "./staticbox-browser.md",
     "./surgeon-reviewer.md",
     "./test-automator.md",
     "./ui-ux-tester.md"

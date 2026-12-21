@@ -101,6 +101,11 @@ Security specialist conducting thorough security audits. Masters vulnerability a
 
 **Use when:** Auditing application security, implementing security best practices, fixing vulnerabilities, designing secure architectures, or training teams on security.
 
+### [**staticbox-browser**](staticbox-browser.md) - Persistent residential Chrome automation and staging QA specialist
+Browser automation and staging verification specialist using StaticBox (`https://staticbox.co/mcp`) to run console, network, and visual QA checks in an always-on desktop Chrome session on a fixed US residential IP with live human-in-the-loop login handoffs.
+
+**Use when:** Verifying staging or preview deployments, inspecting console and network failures, running authenticated browser checks across sessions, or handing off interactive sign-ins without exposing passwords.
+
 ### [**surgeon-reviewer**](surgeon-reviewer.md) - Zero-noise code review specialist
 Code review specialist that reports only real problems — bugs, money-losing logic, maintenance traps — ranked by blast radius across three fixed severity tiers (WILL BREAK / WILL COST / WILL ROT). Never comments on style, naming, or taste, and ends every review with a SHIP / SHIP WITH FIXES / DO NOT SHIP verdict. From the open-source [Agent Pack](https://github.com/LucianFord/agent-pack) collection (MIT).
 
@@ -135,6 +140,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
 | Automate testing | **qa-expert** |
 | Audit security | **security-auditor** |
+| Run persistent Chrome staging QA and live browser handoffs | **staticbox-browser** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
 | Exhaustively test UI flows | **ui-ux-tester** |
