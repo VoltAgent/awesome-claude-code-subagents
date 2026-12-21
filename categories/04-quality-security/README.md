@@ -26,6 +26,11 @@ Active Directory security specialist reviewing directory configuration, admin mo
 
 **Use when:** Reviewing AD security posture, assessing privileged groups and delegation, tightening GPOs and auth settings, or planning hardening work to reduce lateral movement and domain compromise risk.
 
+### [**ai-diff-verifier**](ai-diff-verifier.md) - Pre-merge AI diff verifier
+Pre-merge verification specialist that inspects AI-written git diffs for undeclared or hallucinated imports, leftover debugger statements, truncation placeholders (`// ... rest of the code`), and oversized diffs. Pairs with the open-source [slop-gate-lite](https://github.com/NorthlineSystems/slop-gate-lite) CLI and skill.
+
+**Use when:** Running a pre-commit or pre-PR check after an AI coding agent edits files, verifying new imports against project manifests, or catching truncation slop before human review.
+
 ### [**ai-writing-auditor**](ai-writing-auditor.md) - AI writing pattern detector and rewriter
 Detects 34 categories of AI writing patterns in content and rewrites text to remove them. Uses a 103-entry tiered vocabulary (P0/P1/P2 severity), content-type profiles for LinkedIn, blogs, technical docs, investor emails, documentation, and casual formats, and produces a findings table with suggested fixes. Based on the open-source [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill.
 
@@ -121,6 +126,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Make apps accessible | **accessibility-tester** |
+| Verify AI-written diffs before merge | **ai-diff-verifier** |
 | Remove AI writing patterns | **ai-writing-auditor** |
 | Review architecture | **architect-reviewer** |
 | Test system resilience | **chaos-engineer** |
