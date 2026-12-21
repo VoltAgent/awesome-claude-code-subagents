@@ -1,5 +1,5 @@
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500" height="500" alt="Group 32" src="https://github.com/user-attachments/assets/55b97c47-8506-4be0-b18f-f5384d063cbb" />
+<img width="1500" height="500" alt="Claude Code Subagents by VoltAgent" src="./assets/claude-code-subagents.png" />
 </a>
 
 <br />
