@@ -71,6 +71,11 @@ Audits web and SaaS repositories plus live staging/production endpoints before l
 
 **Use when:** Preparing a production launch, auditing Next.js/Vite/Astro/Remix deployment configs for leaked secrets or missing CSP/HSTS headers, verifying SPF/DKIM/DMARC DNS records, or checking `llms.txt` and structured data.
 
+### [**pdf-redaction-auditor**](pdf-redaction-auditor.md) - Offline PDF redaction leak and metadata hygiene specialist
+Audits local PDFs (zero uploads) before sharing, committing, or RAG ingestion across five surfaces: fake black-box overlay redactions over selectable text, residual `/Info` and XMP metadata, incremental `%%EOF` save history, hidden annotations/AcroForm/OCG layers, and unpurged canary strings.
+
+**Use when:** Verifying redacted PDFs before external sharing, screening legal/HR/compliance documents before RAG or LLM ingestion, or adding offline PDF hygiene gates to CI/CD.
+
 ### [**penetration-tester**](penetration-tester.md) - Ethical hacking specialist
 Security expert simulating attacks to find vulnerabilities. Masters OWASP Top 10, penetration testing tools, and exploit techniques. Thinks like an attacker to defend like a pro.
 
@@ -128,6 +133,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Achieve compliance | **compliance-auditor** |
 | GDPR / CCPA privacy compliance | **gdpr-ccpa-compliance** |
 | Pre-launch security headers, bundle secrets & DNS readiness | **launch-readiness-auditor** |
+| Audit PDFs offline for fake redactions, metadata & %%EOF leaks | **pdf-redaction-auditor** |
 | Debug complex issues | **debugger** |
 | Investigate errors | **error-detective** |
 | Test security | **penetration-tester** |

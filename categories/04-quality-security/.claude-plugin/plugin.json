@@ -1,6 +1,6 @@
 {
   "name": "voltagent-qa-sec",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "Testing, security, and code quality experts - code review, penetration testing, QA automation, and UI flow validation",
   "author": {
     "name": "VoltAgent Community",
@@ -20,6 +20,7 @@
     "./error-detective.md",
     "./gdpr-ccpa-compliance.md",
     "./launch-readiness-auditor.md",
+    "./pdf-redaction-auditor.md",
     "./penetration-tester.md",
     "./performance-engineer.md",
     "./ponder-auditor.md",
