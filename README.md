@@ -209,6 +209,7 @@ Testing, security, and code quality experts.
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.md) - GDPR and CCPA privacy compliance specialist
 - [**error-detective**](categories/04-quality-security/error-detective.md) - Error analysis and resolution expert
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.md) - Pre-launch web security headers, client-side bundle secret leak, SPF/DKIM/DMARC DNS, and AI crawler readiness auditor
+- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.md) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.md) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.md) - Performance optimization expert
 - [**ponder-auditor**](categories/04-quality-security/ponder-auditor.md) - Convergent multi-pass codebase, UI, and security deliberation specialist with 100% coverage gate and epistemic silence
