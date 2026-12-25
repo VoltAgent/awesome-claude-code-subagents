@@ -340,6 +340,7 @@ Agent coordination and meta-programming.
 Research, search, and analysis specialists.
 
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
+- [**citation-integrity-auditor**](categories/10-research-analysis/citation-integrity-auditor.md) - Academic DOI, BibTeX, retraction, and citation metadata-drift auditor
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist
