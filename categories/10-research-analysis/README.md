@@ -21,6 +21,11 @@ Statistical analysis expert interpreting A/B test results, p-values, confidence 
 
 **Use when:** Analyzing A/B or experiment results, interpreting p-values, making ship or no-ship decisions, evaluating statistical vs. practical significance, or validating test integrity.
 
+### [**citation-integrity-auditor**](citation-integrity-auditor.md) - Academic DOI, BibTeX, retraction, and citation metadata-drift auditor
+Citation verification specialist auditing academic references across BibTeX, LaTeX, Markdown, and Quarto manuscripts against live Crossref and OpenAlex registries. Detects fabricated DOIs, retracted papers, and author/year metadata drift before submission or publication.
+
+**Use when:** Auditing `references.bib` or research manuscripts, verifying DOIs against Crossref and OpenAlex, screening for retracted citations, or catching hallucinated academic references.
+
 ### [**cohort-analysis**](cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 Retention analysis expert understanding how user groups behave over time. Diagnoses retention curve shapes, identifies activation metrics (the "Aha Moment"), and tracks whether product improvements are actually moving retention numbers.
 
@@ -76,6 +81,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Analyze A/B test results | **ab-test-analysis** |
+| Audit academic DOIs, BibTeX, and retractions | **citation-integrity-auditor** |
 | Analyze user retention | **cohort-analysis** |
 | Challenge assumptions from scratch | **first-principles-thinking** |
 | Deep topic research | **research-analyst** |
