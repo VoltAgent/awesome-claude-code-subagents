@@ -56,6 +56,11 @@ Privacy compliance expert covering GDPR (EU) and CCPA/CPRA (California). Identif
 
 **Use when:** Assessing GDPR or CCPA compliance gaps, implementing data subject rights (access, deletion, portability), reviewing consent flows, preparing for a privacy audit, or onboarding a new data processor.
 
+### [**jarbird-cost-auditor**](jarbird-cost-auditor.md) - LLM API cost, prompt-cache break-even, and ZDR routing boundary auditor
+Audits OpenAI- and OpenRouter-compatible model configurations against live keyless public pricing feeds (`jarbird.com/api/v1/sightings` and `openrouter.ai/api/v1/models`), computes cache-write-aware break-even, checks Chat Completions protocol compatibility, and verifies Zero Data Retention (`provider.zdr: true`) isolation for sensitive workloads.
+
+**Use when:** Auditing LLM API bills or CI eval configs, comparing OpenRouter vs. Jarbird live spreads and prompt-cache break-even, checking context-window tiers, or verifying ZDR routing boundaries for private prompts.
+
 ### [**debugger**](debugger.md) - Advanced debugging specialist
 Debugging expert solving the most complex issues. Masters debugging tools, techniques, and methodologies across languages and platforms. Finds root causes where others give up.
 
@@ -127,6 +132,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Review code quality | **code-reviewer** |
 | Achieve compliance | **compliance-auditor** |
 | GDPR / CCPA privacy compliance | **gdpr-ccpa-compliance** |
+| Audit LLM API costs, prompt-cache break-even & ZDR routing | **jarbird-cost-auditor** |
 | Pre-launch security headers, bundle secrets & DNS readiness | **launch-readiness-auditor** |
 | Debug complex issues | **debugger** |
 | Investigate errors | **error-detective** |
