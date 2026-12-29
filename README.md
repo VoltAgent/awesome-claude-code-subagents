@@ -230,6 +230,7 @@ Data engineering, ML, and AI specialists.
 - [**data-scientist**](categories/05-data-ai/data-scientist.md) - Analytics and insights expert
 - [**database-optimizer**](categories/05-data-ai/database-optimizer.md) - Database performance specialist
 - [**llm-architect**](categories/05-data-ai/llm-architect.md) - Large language model architect
+- [**llm-cost-and-cache-auditor**](categories/05-data-ai/llm-cost-and-cache-auditor.md) - LLM token economics, prompt-cache breakeven, and API/CLI quota error auditor
 - [**machine-learning-engineer**](categories/05-data-ai/machine-learning-engineer.md) - Machine learning systems expert
 - [**ml-engineer**](categories/05-data-ai/ml-engineer.md) - Machine learning specialist
 - [**mlops-engineer**](categories/05-data-ai/mlops-engineer.md) - MLOps and model deployment expert
