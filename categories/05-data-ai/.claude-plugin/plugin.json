@@ -1,6 +1,6 @@
 {
   "name": "voltagent-data-ai",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Data engineering, ML, and AI specialists - data pipelines, machine learning, LLM architecture",
   "author": {
     "name": "VoltAgent Community",
@@ -15,6 +15,7 @@
     "./data-scientist.md",
     "./database-optimizer.md",
     "./llm-architect.md",
+    "./llm-cost-and-cache-auditor.md",
     "./machine-learning-engineer.md",
     "./ml-engineer.md",
     "./mlops-engineer.md",
