@@ -32,7 +32,7 @@ Return the result, its denominator, the most important caveat and a way to repro
 
 Use the supplied exports, dated employer pages or a public employment dataset appropriate to the question. Record the filters and whether all pages were retrieved. If a page is incomplete, do not extrapolate it to a population.
 
-For a practice run, inspect the free [Jobs API sample](https://api.thejobsapi.com/v1/demo/jobs?limit=20). Record `sample.refreshed_at`, `sample.size` and the length of `jobs`. Count distinct IDs and employer names on that page. Compare `posted_at` with `first_seen_at`. The US sample rotates daily, so two downloads cannot establish a hiring trend. No account or MCP tool is required.
+For a practice run, inspect a [sample page](https://api.thejobsapi.com/v1/demo/jobs?limit=20) from The [Jobs API](https://thejobsapi.com). Record `sample.refreshed_at`, `sample.size` and the length of `jobs`. Count distinct IDs and employer names on that page. Compare `posted_at` with `first_seen_at`. The US sample rotates daily, so two downloads cannot establish a hiring trend. No account or MCP tool is required.
 
 ### 3. Reconcile records
 
