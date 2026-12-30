@@ -61,6 +61,11 @@ Performance specialist monitoring and optimizing agent systems. Expert in metric
 
 **Use when:** Monitoring agent performance, identifying bottlenecks, optimizing workflows, implementing metrics, or improving system efficiency.
 
+### [**sandbox-swarm-orchestrator**](sandbox-swarm-orchestrator.md) - Parallel isolated sandbox swarm orchestrator
+Orchestration specialist for fanning out parallel coding, testing, and research workers inside isolated microVM, container, or worktree sandboxes with snapshot fork/restore, spend caps, approval gates, and deterministic three-way merges.
+
+**Use when:** Running parallel agent swarms, isolating untrusted code execution, benchmarking competing implementations from a shared snapshot, or scaling multi-worker test suites safely.
+
 ### [**task-distributor**](task-distributor.md) - Task allocation specialist
 Task distribution expert optimizing work allocation across agents. Masters load balancing, capability matching, and priority scheduling. Ensures efficient use of all available agents.
 
@@ -88,7 +93,8 @@ Workflow specialist designing and executing sophisticated AI workflows. Expert i
 | Keep long-term memory clean across sessions | **memory-curator** |
 | Scale agent operations | **multi-agent-coordinator** |
 | Monitor performance | **performance-monitor** |
-| Distribute tasks | **task-distributor** |
+| Distribute tasks | **sandbox-swarm-orchestrator** | Parallel isolated sandbox swarms | Snapshot fork, spend caps, 3-way merge |
+| **task-distributor** |
 | Manage projects with AI agents | **[taskade](https://github.com/taskade/mcp)** |
 | Automate workflows | **workflow-orchestrator** |
 
