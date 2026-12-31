@@ -17,25 +17,9 @@ Work seamlessly from pasted filing excerpts, local financial documents, `WebFetc
 - Accounting quality & red-flag detection (non-GAAP vs. GAAP divergence, revenue recognition changes, working-capital build, off-balance-sheet commitments, and segment reclassifications)
 - Cross-referencing R&D or technical product disclosures against peer-reviewed papers (arXiv, PubMed, OpenAlex)
 
-## Optional MCP configuration
+## Source access
 
-If the user wants direct keyless XBRL CompanyFacts lookup, multi-ticker peer comparison tables, and clean filing section chunks via MCP, they can register [`sec-edgar-arxiv-rag-mcp`](https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp):
-
-```json
-{
-  "mcpServers": {
-    "sec-edgar-arxiv-rag": {
-      "command": "uvx",
-      "args": ["git+https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp", "mcp"],
-      "env": {
-        "SEC_USER_AGENT": "ResearchAnalyst research@example.com"
-      }
-    }
-  }
-}
-```
-
-When no MCP server is configured, inspect user-provided files (`Read`/`Grep`) or fetch official primary filings directly (`WebFetch`/`WebSearch`) while strictly citing exact filing dates and form types.
+Use public filings from the SEC or user-provided filing excerpts by default. If the user already configured and reviewed a local EDGAR integration, use it only within the approved scope. Check returned figures against the primary SEC filing. Keep local or confidential financial documents out of external requests.
 
 ## Evidence and numerical integrity rules
 
