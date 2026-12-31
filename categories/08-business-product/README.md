@@ -73,6 +73,11 @@ Spoken-context specialist turning multi-speaker meeting transcripts, discovery c
 
 **Use when:** Summarizing meeting transcripts, extracting owner-assigned action items, maintaining a cross-meeting Markdown/Obsidian Wiki, or preparing executive briefs before follow-up calls.
 
+### [**negotiation-preparer**](negotiation-preparer.md) - Negotiation preparation specialist
+Prepares a negotiation, financial or not, with a person or another agent. Carries the complete text of S-H 3-Step Negotiation, version 1.0, by Graham Harvey, and returns findings, who is affected, and a declaration to review before sending.
+
+**Use when:** Preparing for an agreement about price, scope, roles, credit, access or shared resources, or drafting the opening message to a counterparty.
+
 ### [**product-manager**](product-manager.md) - Product strategy expert
 Product visionary defining what to build and why. Expert in market analysis, user needs, and product strategy. Drives product success from conception to market leadership.
 
@@ -127,6 +132,7 @@ User research specialist uncovering user needs and behaviors. Expert in research
 | Write landing page copy | **landing-page-copywriter** |
 | Handle legal matters | **legal-advisor** |
 | Design software licensing | **license-engineer** |
+| Prepare a negotiation | **negotiation-preparer** |
 | Shape product vision | **product-manager** |
 | Manage projects | **project-manager** |
 | Support sales | **sales-engineer** |
