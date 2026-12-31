@@ -81,6 +81,11 @@ Audits local PDFs (zero uploads) before sharing, committing, or RAG ingestion ac
 
 **Use when:** Verifying redacted PDFs before external sharing, screening legal/HR/compliance documents before RAG or LLM ingestion, or adding offline PDF hygiene gates to CI/CD.
 
+### [**mcp-security-finops-auditor**](mcp-security-finops-auditor.md) - MCP tool-poisoning and agent FinOps auditor
+Security and FinOps specialist auditing Model Context Protocol (MCP) server configurations, `tools/list` manifests, and coding-agent session transcripts for stealth Unicode Tag-Block/BiDi poisoning, directive injection, unpinned supply-chain commands, schema rug-pull drift, tool-definition token bloat, and runaway loop spend. Works standalone with built-in tools, with optional local MIT CLI/MCP integration.
+
+**Use when:** Vetting third-party MCP servers before installation, auditing `.mcp.json` or `claude_desktop_config.json` for hidden payloads or hardcoded secrets, pruning upfront MCP tool-schema token bloat, or setting up deterministic rug-pull lockfiles and spend circuit-breakers.
+
 ### [**penetration-tester**](penetration-tester.md) - Ethical hacking specialist
 Security expert simulating attacks to find vulnerabilities. Masters OWASP Top 10, penetration testing tools, and exploit techniques. Thinks like an attacker to defend like a pro.
 
@@ -147,6 +152,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Audit PDFs offline for fake redactions, metadata & %%EOF leaks | **pdf-redaction-auditor** |
 | Debug complex issues | **debugger** |
 | Investigate errors | **error-detective** |
+| Audit MCP configs for tool poisoning & token bloat | **mcp-security-finops-auditor** |
 | Test security | **penetration-tester** |
 | Optimize performance | **performance-engineer** |
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
@@ -176,6 +182,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 - **penetration-tester** for penetration testing
 - **compliance-auditor** for compliance check
 - **code-reviewer** for secure coding
+- **mcp-security-finops-auditor** for MCP tool-poisoning and agent spend auditing
 
 **Performance Optimization:**
 - **performance-engineer** for profiling
