@@ -26,6 +26,11 @@ Active Directory security specialist reviewing directory configuration, admin mo
 
 **Use when:** Reviewing AD security posture, assessing privileged groups and delegation, tightening GPOs and auth settings, or planning hardening work to reduce lateral movement and domain compromise risk.
 
+### [**ai-agent-reviewer**](ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
+Reviews code that runs an LLM agent, chatbot, tool-calling loop or AI automation for failures that only show up with real users: risky tools that can run twice (double clicks, retries, webhook redelivery, concurrent resumes), writes and payments without an approval checked in code, rules with one right answer left to the prompt, personal data and injection paths into the prompt, and missing step, time or cost limits. Returns ranked findings with file:line, a failure scenario and a fix, plus a ship verdict. Read-only. From [claude-code-agents](https://github.com/sonuyadav51/claude-code-agents).
+
+**Use when:** An agent or AI automation is about to ship, after adding a tool that writes data, spends money or contacts people, or before switching to a different model.
+
 ### [**ai-writing-auditor**](ai-writing-auditor.md) - AI writing pattern detector and rewriter
 Detects 34 categories of AI writing patterns in content and rewrites text to remove them. Uses a 103-entry tiered vocabulary (P0/P1/P2 severity), content-type profiles for LinkedIn, blogs, technical docs, investor emails, documentation, and casual formats, and produces a findings table with suggested fixes. Based on the open-source [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill.
 
@@ -96,6 +101,11 @@ Quality assurance master designing comprehensive test strategies. Expert in test
 
 **Use when:** Setting up test automation, designing test strategies, implementing CI/CD testing, improving test coverage, or establishing QA processes.
 
+### [**review-triage**](review-triage.md) - Pre-review risk triage specialist
+Reads a change set before any expensive review, checks which automated gates (secret scan, lint, types, tests, dependency audit) actually ran, and classifies the change against sensitive boundaries such as auth, money, secrets, untrusted input, and deletion. Returns a SKIP / LIGHT / FULL / BLOCK decision with a per-reviewer focus list, excludes what green gates already cover, and caps review-and-fix at three rounds.
+
+**Use when:** Deciding whether a change needs a full security + QA review, keeping multi-agent review costs down, or making sure reviewers focus on the risky lines instead of re-checking what CI already proved.
+
 ### [**security-auditor**](security-auditor.md) - Security vulnerability expert
 Security specialist conducting thorough security audits. Masters vulnerability assessment, security best practices, and remediation strategies. Protects applications from evolving threats.
 
@@ -121,6 +131,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Make apps accessible | **accessibility-tester** |
+| Check an AI agent before it ships | **ai-agent-reviewer** |
 | Remove AI writing patterns | **ai-writing-auditor** |
 | Review architecture | **architect-reviewer** |
 | Test system resilience | **chaos-engineer** |
@@ -134,6 +145,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Optimize performance | **performance-engineer** |
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
 | Automate testing | **qa-expert** |
+| Decide review depth for a change | **review-triage** |
 | Audit security | **security-auditor** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
