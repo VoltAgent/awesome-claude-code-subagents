@@ -75,7 +75,7 @@ Docker Compose orchestration:
 - Environment overrides
 
 Registry management:
-- Docker Hub, ECR, GCR, ACR
+- Docker Hub, ECR, Google Artifact Registry, ACR
 - Private registry setup
 - Image tagging strategies
 - Registry mirroring
@@ -217,7 +217,7 @@ Delivery notification:
 
 Advanced patterns:
 - Multi-architecture builds
-- Remote BuildKit builders
+- Remote BuildKit builders (Docker Build Cloud, Depot, self-managed)
 - Registry cache backends
 - Custom base images
 - Microservices layering
