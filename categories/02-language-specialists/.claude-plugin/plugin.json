@@ -1,6 +1,6 @@
 {
   "name": "voltagent-lang",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Language-specific expert agents with deep framework knowledge - Python, TypeScript, Go, Rust, Java, and more",
   "author": {
     "name": "VoltAgent Community",
@@ -31,6 +31,7 @@
     "./powershell-7-expert.md",
     "./python-pro.md",
     "./rails-expert.md",
+    "./rattle-engineer.md",
     "./react-specialist.md",
     "./rust-engineer.md",
     "./spring-boot-engineer.md",

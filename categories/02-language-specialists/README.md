@@ -124,6 +124,11 @@ Version-aware Ruby on Rails specialist covering Rails 7.x through 8.1 with Ruby 
 
 **Use when:** Building Rails applications, implementing real-time features with Hotwire, optimizing Active Record queries, or upgrading Rails versions.
 
+### [**rattle-engineer**](rattle-engineer.md) - Formally verified Rattle and AnTT systems programming specialist
+Rattle and AnTT specialist focusing on machine-checked `requires`/`ensures` contracts, zero-axiom proofs, specification-uniqueness auditing, and capability-gated dependency management via `maraca`.
+
+**Use when:** Writing or proving Rattle (`*.rt`) and AnTT (`*.antt`) libraries, auditing contract strength and capabilities, or debugging formal proof obligations.
+
 ### [**react-specialist**](react-specialist.md) - React 18+ modern patterns expert
 React ecosystem expert mastering hooks, concurrent features, and modern patterns. Builds performant, maintainable React applications with best practices.
 
@@ -188,6 +193,7 @@ Vue.js framework specialist mastering the Composition API, reactivity system, an
 | PHP | **php-pro** | Web development, APIs |
 | Python | **python-pro** | General purpose, data science |
 | Rails | **rails-expert** | Rapid web development |
+| Rattle | **rattle-engineer** | Formally verified systems software, AnTT proofs |
 | React | **react-specialist** | Modern web UIs |
 | Rust | **rust-engineer** | Systems software, WebAssembly |
 | Spring Boot | **spring-boot-engineer** | Java microservices |
@@ -219,6 +225,7 @@ Vue.js framework specialist mastering the Composition API, reactivity system, an
 
 **Systems Programming:**
 - **rust-engineer** for safety-critical systems
+- **rattle-engineer** for formally verified systems libraries and AnTT proofs
 - **cpp-pro** for performance-critical applications
 - **golang-pro** for concurrent systems
 
