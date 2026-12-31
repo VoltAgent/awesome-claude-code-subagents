@@ -1,6 +1,6 @@
 {
   "name": "voltagent-meta",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Agent coordination and meta-programming - multi-agent orchestration, workflow automation, and safe refactor governance. Works best with other voltagent plugins installed.",
   "author": {
     "name": "VoltAgent Community",
@@ -19,6 +19,7 @@
     "./memory-curator.md",
     "./multi-agent-coordinator.md",
     "./performance-monitor.md",
+    "./sandbox-swarm-orchestrator.md",
     "./task-distributor.md",
     "./workflow-orchestrator.md"
   ]
