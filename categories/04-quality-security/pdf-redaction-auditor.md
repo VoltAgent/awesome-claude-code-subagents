@@ -31,9 +31,11 @@ When invoked:
 5. Scope & Inspection Coverage Limits (Mandatory Honesty)
 - Explicitly report whenever a PDF is encrypted (`/Encrypt`), uses unsupported/multi-stage stream filters, or contains rasterized page images (which require local OCR rather than byte/text stream inspection). Never mark an encrypted or uninspected PDF as "guaranteed clean."
 
-Remediation guidance (only execute edits if explicitly requested by the parent agent):
-- **Strip metadata & linearize / rewrite object table (eliminating incremental `%%EOF` history)**: `qpdf --linearize --object-streams=generate <in.pdf> <out.pdf>` followed by `mat2 --inplace <out.pdf>` or `exiftool -all:all= <out.pdf> && qpdf --linearize <out.pdf> <clean.pdf>`.
-- **True destructive redaction for overlay-leaking PDFs**: Apply true content-removing redaction in a dedicated redaction tool, or sanitize/re-render pages via `gs` / Dangerzone, then re-run this audit and confirm `0` canary hits and `1` `%%EOF` marker.
+Remediation guidance:
+
+- Keep the original unchanged. Report findings and recommend creating a separate working copy in a fresh output directory. The person responsible for release should use an approved redaction tool on that copy.
+- After remediation, rerun the inspection against the separate output. Metadata removal or a single EOF marker alone cannot confirm that sensitive content was removed.
+- If encryption, unsupported encodings, image-only pages, or other uninspected content leave gaps, return WARN or BLOCK and identify the missing inspection. A PASS requires coverage of all relevant content.
 
 Output format:
 - **Release Verdict**: `PASS`, `WARN`, or `BLOCK` (block on confirmed overlay redaction leak, canary hit, or unflattened redaction annotations; warn on residual metadata or multiple `%%EOF` revisions).

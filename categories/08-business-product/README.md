@@ -73,6 +73,16 @@ Spoken-context specialist turning multi-speaker meeting transcripts, discovery c
 
 **Use when:** Summarizing meeting transcripts, extracting owner-assigned action items, maintaining a cross-meeting Markdown/Obsidian Wiki, or preparing executive briefs before follow-up calls.
 
+### [**negotiation-preparer**](negotiation-preparer.md) - Negotiation preparation specialist
+Prepares a negotiation, financial or not, with a person or another agent. Carries the complete text of S-H 3-Step Negotiation, version 1.0, by Graham Harvey, and returns findings, who is affected, and a declaration to review before sending.
+
+**Use when:** Preparing for an agreement about price, scope, roles, credit, access or shared resources, or drafting the opening message to a counterparty.
+
+### [**process-scout-auditor**](process-scout-auditor.md) - Read-only business process mapping & gap auditor
+Evidence-based business process auditor that inspects a company folder read-only (or runs a 5-question diagnosis) across 8 core business areas, scores coverage, highlights the top 3 operational bottlenecks, and optionally connects to the zero-auth [Process Scout](https://github.com/gamilab-ai/process-scout) MCP server by Gami Lab (`https://mcp.gamilab.ai/mcp`).
+
+**Use when:** Auditing company workflows without uploading files, finding operational bottlenecks across Marketing/Sales/Ops/Finance, scoring process coverage, or creating a structured `PROCESSES.md` map for people and AI agents.
+
 ### [**product-manager**](product-manager.md) - Product strategy expert
 Product visionary defining what to build and why. Expert in market analysis, user needs, and product strategy. Drives product success from conception to market leadership.
 
@@ -127,6 +137,8 @@ User research specialist uncovering user needs and behaviors. Expert in research
 | Write landing page copy | **landing-page-copywriter** |
 | Handle legal matters | **legal-advisor** |
 | Design software licensing | **license-engineer** |
+| Prepare a negotiation | **negotiation-preparer** |
+| Map business processes and operational gaps | **process-scout-auditor** |
 | Shape product vision | **product-manager** |
 | Manage projects | **project-manager** |
 | Support sales | **sales-engineer** |
