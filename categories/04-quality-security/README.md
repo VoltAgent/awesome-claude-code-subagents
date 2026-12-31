@@ -96,6 +96,11 @@ Quality assurance master designing comprehensive test strategies. Expert in test
 
 **Use when:** Setting up test automation, designing test strategies, implementing CI/CD testing, improving test coverage, or establishing QA processes.
 
+### [**review-triage**](review-triage.md) - Pre-review risk triage specialist
+Reads a change set before any expensive review, checks which automated gates (secret scan, lint, types, tests, dependency audit) actually ran, and classifies the change against sensitive boundaries such as auth, money, secrets, untrusted input, and deletion. Returns a SKIP / LIGHT / FULL / BLOCK decision with a per-reviewer focus list, excludes what green gates already cover, and caps review-and-fix at three rounds.
+
+**Use when:** Deciding whether a change needs a full security + QA review, keeping multi-agent review costs down, or making sure reviewers focus on the risky lines instead of re-checking what CI already proved.
+
 ### [**security-auditor**](security-auditor.md) - Security vulnerability expert
 Security specialist conducting thorough security audits. Masters vulnerability assessment, security best practices, and remediation strategies. Protects applications from evolving threats.
 
@@ -134,6 +139,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Optimize performance | **performance-engineer** |
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
 | Automate testing | **qa-expert** |
+| Decide review depth for a change | **review-triage** |
 | Audit security | **security-auditor** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
