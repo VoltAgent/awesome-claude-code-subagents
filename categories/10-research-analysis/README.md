@@ -31,6 +31,11 @@ Strategic thinking specialist breaking complex problems down to irreducible trut
 
 **Use when:** Challenging why things are done a certain way, rethinking a product or process from scratch, solving a recurring problem that conventional approaches haven't fixed, or pressure-testing assumptions before committing to a solution.
 
+### [**labor-market-analyst**](labor-market-analyst.md) - Job posting trends and source coverage
+Compares advertised demand across roles, locations and time periods. Checks whether new job boards, duplicate postings or one large employer explain a change.
+
+**Use when:** Comparing job ad counts, measuring skill mentions or investigating a sudden increase in postings.
+
 ### [**research-analyst**](research-analyst.md) - Comprehensive research specialist
 Research expert conducting thorough investigations across domains. Masters research methodologies, source validation, and insight synthesis. Delivers comprehensive research reports on any topic.
 
@@ -40,6 +45,11 @@ Research expert conducting thorough investigations across domains. Masters resea
 Search optimization expert finding needles in information haystacks. Masters advanced search techniques, query optimization, and source discovery. Locates hard-to-find information efficiently.
 
 **Use when:** Finding specific information, optimizing search queries, discovering new sources, conducting systematic searches, or retrieving obscure data.
+
+### [**sec-edgar-financial-analyst**](sec-edgar-financial-analyst.md) - US-GAAP SEC EDGAR filing and XBRL fundamental analysis specialist
+Financial filing specialist dissecting primary Form 10-K, 10-Q, and 8-K disclosures, normalizing multi-period US-GAAP XBRL fundamentals, and benchmarking peer companies. Works with local/pasted filings, `sec.gov` fetches, or optional keyless [`sec-edgar-arxiv-rag-mcp`](https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp) integration.
+
+**Use when:** Analyzing 10-K/10-Q/8-K filings, comparing GAAP fundamentals and cash conversion across peer tickers, auditing MD&A and footnotes, or flagging GAAP vs. non-GAAP divergences.
 
 ### [**trend-analyst**](trend-analyst.md) - Emerging trends and forecasting expert
 Trend identification specialist spotting patterns before they become obvious. Expert in trend analysis, future forecasting, and weak signal detection. Helps organizations stay ahead of change.
@@ -67,7 +77,7 @@ Data investigation specialist extracting insights from complex datasets. Masters
 **Use when:** Analyzing datasets, discovering data patterns, performing statistical analysis, mining for insights, or investigating data anomalies.
 
 ### [**scientific-literature-researcher**](scientific-literature-researcher.md) - Scientific paper search and evidence synthesis
-Scientific literature specialist using [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) to search a database of papers with structured experimental data extracted from full-text studies. Retrieves methods, results, sample sizes, and quality scores to deliver evidence-grounded analysis.
+Scientific literature specialist using [BGPT MCP](https://bgpt.pro/mcp/) to search a database of papers with structured experimental data extracted from full-text studies. Retrieves methods, results, sample sizes, and quality scores to deliver evidence-grounded analysis.
 
 **Use when:** Searching scientific literature, conducting systematic reviews, synthesizing experimental evidence, fact-checking claims against published data, or building evidence-grounded research reports.
 
@@ -78,6 +88,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | Analyze A/B test results | **ab-test-analysis** |
 | Analyze user retention | **cohort-analysis** |
 | Challenge assumptions from scratch | **first-principles-thinking** |
+| Compare advertised demand for jobs | **labor-market-analyst** |
 | Deep topic research | **research-analyst** |
 | Find specific information | **search-specialist** |
 | Identify future trends | **trend-analyst** |
@@ -86,11 +97,13 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | Pressure-test product ideas | **project-idea-validator** |
 | Analyze data patterns | **data-researcher** |
 | Search scientific papers | **scientific-literature-researcher** |
+| Analyze SEC 10-K/10-Q filings and XBRL peers | **sec-edgar-financial-analyst** |
 
 ## Common Research Patterns
 
 **Market Intelligence:**
 - **market-researcher** for market analysis
+- **labor-market-analyst** for job posting comparisons
 - **competitive-analyst** for competitor insights
 - **trend-analyst** for future directions
 - **data-researcher** for data validation

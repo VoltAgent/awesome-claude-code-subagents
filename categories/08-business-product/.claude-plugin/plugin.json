@@ -1,6 +1,6 @@
 {
   "name": "voltagent-biz",
-  "version": "1.0.8",
+  "version": "1.0.11",
   "description": "Product, legal, and business specialists - product strategy, licensing, project management, UX research",
   "author": {
     "name": "VoltAgent Community",
@@ -11,6 +11,7 @@
   "agents": [
     "./aeo-visibility-auditor.md",
     "./assumption-mapping.md",
+    "./au-privacy-adm-auditor.md",
     "./backlog-grooming.md",
     "./business-analyst.md",
     "./content-marketer.md",
@@ -21,6 +22,8 @@
     "./legal-advisor.md",
     "./license-engineer.md",
     "./meeting-notes-synthesizer.md",
+    "./negotiation-preparer.md",
+    "./process-scout-auditor.md",
     "./product-manager.md",
     "./project-manager.md",
     "./sales-engineer.md",

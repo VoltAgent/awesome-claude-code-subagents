@@ -27,6 +27,11 @@ Product validation expert surfacing and prioritizing risky assumptions in produc
 
 **Use when:** Starting a new product or feature, de-risking ideas before sprint commitment, identifying which assumptions to validate first, or building a lightweight experiment plan.
 
+### [**au-privacy-adm-auditor**](au-privacy-adm-auditor.md) - Australian Privacy Act & ADM compliance auditor
+Australian compliance engineering specialist auditing AI workflows and public privacy policies against Privacy Act 1988 (Cth) APP 1.7-1.9 Automated Decision-Making disclosure duties (commenced 10 December 2026), APP 8 cross-border controls, ATO ABN/10% GST rules, and state call-recording statutes.
+
+**Use when:** Auditing Australian AI workflows for APP 1.7-1.9 disclosure triggers, separating storage vs inference residency under APP 8, verifying deterministic ATO ABN/GST checks, or checking Australian call-recording consent boundaries.
+
 ### [**backlog-grooming**](backlog-grooming.md) - Backlog refinement specialist
 Agile backlog expert keeping product backlogs healthy — well-estimated, well-defined, prioritized, and sprint-ready. Runs grooming sessions, enforces story readiness, and eliminates zombie tickets.
 
@@ -72,6 +77,16 @@ Licensing systems expert designing OSS and proprietary licensing architectures f
 Spoken-context specialist turning multi-speaker meeting transcripts, discovery calls, and MCP session streams into verified decision logs, owner-assigned action items, and linked Markdown Wiki pages without hallucinating unstated commitments.
 
 **Use when:** Summarizing meeting transcripts, extracting owner-assigned action items, maintaining a cross-meeting Markdown/Obsidian Wiki, or preparing executive briefs before follow-up calls.
+
+### [**negotiation-preparer**](negotiation-preparer.md) - Negotiation preparation specialist
+Prepares a negotiation, financial or not, with a person or another agent. Carries the complete text of S-H 3-Step Negotiation, version 1.0, by Graham Harvey, and returns findings, who is affected, and a declaration to review before sending.
+
+**Use when:** Preparing for an agreement about price, scope, roles, credit, access or shared resources, or drafting the opening message to a counterparty.
+
+### [**process-scout-auditor**](process-scout-auditor.md) - Read-only business process mapping & gap auditor
+Evidence-based business process auditor that inspects a company folder read-only (or runs a 5-question diagnosis) across 8 core business areas, scores coverage, highlights the top 3 operational bottlenecks, and optionally connects to the zero-auth [Process Scout](https://github.com/gamilab-ai/process-scout) MCP server by Gami Lab (`https://mcp.gamilab.ai/mcp`).
+
+**Use when:** Auditing company workflows without uploading files, finding operational bottlenecks across Marketing/Sales/Ops/Finance, scoring process coverage, or creating a structured `PROCESSES.md` map for people and AI agents.
 
 ### [**product-manager**](product-manager.md) - Product strategy expert
 Product visionary defining what to build and why. Expert in market analysis, user needs, and product strategy. Drives product success from conception to market leadership.
@@ -119,6 +134,7 @@ User research specialist uncovering user needs and behaviors. Expert in research
 |-------------------|-------------------|
 | Audit AI search citation readiness | **aeo-visibility-auditor** |
 | Map risky assumptions | **assumption-mapping** |
+| Audit Australian Privacy Act APP 1.7-1.9 & AI compliance | **au-privacy-adm-auditor** |
 | Groom / refine backlog | **backlog-grooming** |
 | Define requirements | **business-analyst** |
 | Create content | **content-marketer** |
@@ -127,6 +143,8 @@ User research specialist uncovering user needs and behaviors. Expert in research
 | Write landing page copy | **landing-page-copywriter** |
 | Handle legal matters | **legal-advisor** |
 | Design software licensing | **license-engineer** |
+| Prepare a negotiation | **negotiation-preparer** |
+| Map business processes and operational gaps | **process-scout-auditor** |
 | Shape product vision | **product-manager** |
 | Manage projects | **project-manager** |
 | Support sales | **sales-engineer** |

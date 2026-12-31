@@ -26,6 +26,11 @@ Active Directory security specialist reviewing directory configuration, admin mo
 
 **Use when:** Reviewing AD security posture, assessing privileged groups and delegation, tightening GPOs and auth settings, or planning hardening work to reduce lateral movement and domain compromise risk.
 
+### [**ai-agent-reviewer**](ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
+Reviews code that runs an LLM agent, chatbot, tool-calling loop or AI automation for failures that only show up with real users: risky tools that can run twice (double clicks, retries, webhook redelivery, concurrent resumes), writes and payments without an approval checked in code, rules with one right answer left to the prompt, personal data and injection paths into the prompt, and missing step, time or cost limits. Returns ranked findings with file:line, a failure scenario and a fix, plus a ship verdict. Read-only. From [claude-code-agents](https://github.com/sonuyadav51/claude-code-agents).
+
+**Use when:** An agent or AI automation is about to ship, after adding a tool that writes data, spends money or contacts people, or before switching to a different model.
+
 ### [**ai-writing-auditor**](ai-writing-auditor.md) - AI writing pattern detector and rewriter
 Detects 34 categories of AI writing patterns in content and rewrites text to remove them. Uses a 103-entry tiered vocabulary (P0/P1/P2 severity), content-type profiles for LinkedIn, blogs, technical docs, investor emails, documentation, and casual formats, and produces a findings table with suggested fixes. Based on the open-source [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill.
 
@@ -71,6 +76,11 @@ Audits web and SaaS repositories plus live staging/production endpoints before l
 
 **Use when:** Preparing a production launch, auditing Next.js/Vite/Astro/Remix deployment configs for leaked secrets or missing CSP/HSTS headers, verifying SPF/DKIM/DMARC DNS records, or checking `llms.txt` and structured data.
 
+### [**pdf-redaction-auditor**](pdf-redaction-auditor.md) - Offline PDF redaction leak and metadata hygiene specialist
+Audits local PDFs (zero uploads) before sharing, committing, or RAG ingestion across five surfaces: fake black-box overlay redactions over selectable text, residual `/Info` and XMP metadata, incremental `%%EOF` save history, hidden annotations/AcroForm/OCG layers, and unpurged canary strings.
+
+**Use when:** Verifying redacted PDFs before external sharing, screening legal/HR/compliance documents before RAG or LLM ingestion, or adding offline PDF hygiene gates to CI/CD.
+
 ### [**mcp-security-finops-auditor**](mcp-security-finops-auditor.md) - MCP tool-poisoning and agent FinOps auditor
 Security and FinOps specialist auditing Model Context Protocol (MCP) server configurations, `tools/list` manifests, and coding-agent session transcripts for stealth Unicode Tag-Block/BiDi poisoning, directive injection, unpinned supply-chain commands, schema rug-pull drift, tool-definition token bloat, and runaway loop spend. Works standalone with built-in tools, with optional local MIT CLI/MCP integration.
 
@@ -101,6 +111,11 @@ Quality assurance master designing comprehensive test strategies. Expert in test
 
 **Use when:** Setting up test automation, designing test strategies, implementing CI/CD testing, improving test coverage, or establishing QA processes.
 
+### [**review-triage**](review-triage.md) - Pre-review risk triage specialist
+Reads a change set before any expensive review, checks which automated gates (secret scan, lint, types, tests, dependency audit) actually ran, and classifies the change against sensitive boundaries such as auth, money, secrets, untrusted input, and deletion. Returns a SKIP / LIGHT / FULL / BLOCK decision with a per-reviewer focus list, excludes what green gates already cover, and caps review-and-fix at three rounds.
+
+**Use when:** Deciding whether a change needs a full security + QA review, keeping multi-agent review costs down, or making sure reviewers focus on the risky lines instead of re-checking what CI already proved.
+
 ### [**security-auditor**](security-auditor.md) - Security vulnerability expert
 Security specialist conducting thorough security audits. Masters vulnerability assessment, security best practices, and remediation strategies. Protects applications from evolving threats.
 
@@ -126,6 +141,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
 | Make apps accessible | **accessibility-tester** |
+| Check an AI agent before it ships | **ai-agent-reviewer** |
 | Remove AI writing patterns | **ai-writing-auditor** |
 | Review architecture | **architect-reviewer** |
 | Test system resilience | **chaos-engineer** |
@@ -133,6 +149,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Achieve compliance | **compliance-auditor** |
 | GDPR / CCPA privacy compliance | **gdpr-ccpa-compliance** |
 | Pre-launch security headers, bundle secrets & DNS readiness | **launch-readiness-auditor** |
+| Audit PDFs offline for fake redactions, metadata & %%EOF leaks | **pdf-redaction-auditor** |
 | Debug complex issues | **debugger** |
 | Investigate errors | **error-detective** |
 | Audit MCP configs for tool poisoning & token bloat | **mcp-security-finops-auditor** |
@@ -140,6 +157,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Optimize performance | **performance-engineer** |
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
 | Automate testing | **qa-expert** |
+| Decide review depth for a change | **review-triage** |
 | Audit security | **security-auditor** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
