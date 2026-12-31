@@ -344,6 +344,7 @@ Research, search, and analysis specialists.
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
+- [**labor-market-analyst**](categories/10-research-analysis/labor-market-analyst.md) - Job posting trends and source coverage
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist
 - [**search-specialist**](categories/10-research-analysis/search-specialist.md) - Advanced information retrieval expert
 - [**trend-analyst**](categories/10-research-analysis/trend-analyst.md) - Emerging trends and forecasting expert
