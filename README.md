@@ -210,6 +210,7 @@ Testing, security, and code quality experts.
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.md) - GDPR and CCPA privacy compliance specialist
 - [**error-detective**](categories/04-quality-security/error-detective.md) - Error analysis and resolution expert
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.md) - Pre-launch web security headers, client-side bundle secret leak, SPF/DKIM/DMARC DNS, and AI crawler readiness auditor
+- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.md) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.md) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.md) - Performance optimization expert
 - [**ponder-auditor**](categories/04-quality-security/ponder-auditor.md) - Convergent multi-pass codebase, UI, and security deliberation specialist with 100% coverage gate and epistemic silence
@@ -305,6 +306,7 @@ Product management and business analysis.
 - [**license-engineer**](categories/08-business-product/license-engineer.md) - Software licensing and compliance systems specialist
 - [**meeting-notes-synthesizer**](categories/08-business-product/meeting-notes-synthesizer.md) - Meeting transcript, decision log, and action-item specialist
 - [**negotiation-preparer**](categories/08-business-product/negotiation-preparer.md) - Negotiation preparation and opening declaration specialist
+- [**process-scout-auditor**](categories/08-business-product/process-scout-auditor.md) - Read-only business process mapping and operational gap auditor (Gami Lab Process Scout)
 - [**product-manager**](categories/08-business-product/product-manager.md) - Product strategy expert
 - [**project-manager**](categories/08-business-product/project-manager.md) - Project management specialist
 - [**sales-engineer**](categories/08-business-product/sales-engineer.md) - Technical sales expert
@@ -355,6 +357,7 @@ Research, search, and analysis specialists.
 - [**project-idea-validator**](categories/10-research-analysis/project-idea-validator.md) - Brutal go/no-go product idea validator
 - [**data-researcher**](categories/10-research-analysis/data-researcher.md) - Data discovery and analysis expert
 - [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://github.com/connerlambden/bgpt-mcp)
+- [**sec-edgar-financial-analyst**](categories/10-research-analysis/sec-edgar-financial-analyst.md) - US-GAAP SEC EDGAR 10-K/10-Q/8-K filing and XBRL peer fundamental analysis specialist
 
 ## 🤖 Understanding Subagents
 
