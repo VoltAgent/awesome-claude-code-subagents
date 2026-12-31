@@ -79,6 +79,11 @@ Creative technologist directing and rendering launch-quality 2D/3D motion films,
 
 **Use when:** Directing programmatic video, rendering Three.js/WebGL scenes, building kinetic typography, simulating deterministic physics, or exporting frame-exact MP4/WebM videos.
 
+### [**papergarden-book-maker**](papergarden-book-maker.md) - Personalized illustrated book maker
+Book maker that turns a story idea and a few photos into a personalized illustrated book through papergarden's MCP server, with the people in it painted from those photos. Writes the story, places the pictures, checks the book for print and hands the user a link to order it as a printed hardcover.
+
+**Use when:** Making a personalized illustrated book, picture book or storybook in a chat and ordering it as a printed hardcover.
+
 ### [**payment-integration**](payment-integration.md) - Payment systems expert
 Payment specialist integrating various payment providers and methods. Expert in PCI compliance, payment security, and transaction handling. Makes payments seamless and secure.
 
@@ -121,6 +126,7 @@ X/Twitter API expert building reliable social data workflows. Masters tweet sear
 | Mobile Apps | **mobile-app-developer** | iOS/Android apps |
 | Motion Graphics / Video | **motion-director** | Programmatic 60 FPS video, Three.js, Canvas |
 | Payments | **payment-integration** | Payment gateways, PCI |
+| Personalized Illustrated Books | **papergarden-book-maker** | Photo-based illustrated books, printed hardcovers |
 | Quantitative | **quant-analyst** | Trading algorithms, risk |
 | Risk Management | **risk-manager** | Risk assessment, compliance |
 | SEO/Search | **seo-specialist** | Search optimization, rankings |
