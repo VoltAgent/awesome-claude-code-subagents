@@ -31,6 +31,11 @@ Strategic thinking specialist breaking complex problems down to irreducible trut
 
 **Use when:** Challenging why things are done a certain way, rethinking a product or process from scratch, solving a recurring problem that conventional approaches haven't fixed, or pressure-testing assumptions before committing to a solution.
 
+### [**labor-market-analyst**](labor-market-analyst.md) - Job posting trends and source coverage
+Compares advertised demand across roles, locations and time periods. Checks whether new job boards, duplicate postings or one large employer explain a change.
+
+**Use when:** Comparing job ad counts, measuring skill mentions or investigating a sudden increase in postings.
+
 ### [**research-analyst**](research-analyst.md) - Comprehensive research specialist
 Research expert conducting thorough investigations across domains. Masters research methodologies, source validation, and insight synthesis. Delivers comprehensive research reports on any topic.
 
@@ -78,6 +83,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 | Analyze A/B test results | **ab-test-analysis** |
 | Analyze user retention | **cohort-analysis** |
 | Challenge assumptions from scratch | **first-principles-thinking** |
+| Compare advertised demand for jobs | **labor-market-analyst** |
 | Deep topic research | **research-analyst** |
 | Find specific information | **search-specialist** |
 | Identify future trends | **trend-analyst** |
@@ -91,6 +97,7 @@ Scientific literature specialist using [BGPT MCP](https://github.com/connerlambd
 
 **Market Intelligence:**
 - **market-researcher** for market analysis
+- **labor-market-analyst** for job posting comparisons
 - **competitive-analyst** for competitor insights
 - **trend-analyst** for future directions
 - **data-researcher** for data validation

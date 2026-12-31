@@ -1,12 +1,12 @@
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500" height="500" alt="Group 32" src="https://github.com/user-attachments/assets/55b97c47-8506-4be0-b18f-f5384d063cbb" />
+<img width="1500" height="500" alt="Claude Code Subagents by VoltAgent" src="./assets/claude-code-subagents.png" />
 </a>
 
 <br />
 <br/>
 
 <div align="center">
-    <strong>The awesome collection of 161+ Claude Code subagents across 10 categories.</strong>
+    <strong>The awesome collection of 162+ Claude Code subagents across 10 categories.</strong>
     <br />
     <br />
 </div>
@@ -14,7 +14,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-161-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-162-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-claude-code-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-claude-code-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -200,6 +200,7 @@ Testing, security, and code quality experts.
 
 - [**accessibility-tester**](categories/04-quality-security/accessibility-tester.md) - A11y compliance expert
 - [**ad-security-reviewer**](categories/04-quality-security/ad-security-reviewer.md) - Active Directory security and GPO audit specialist
+- [**ai-agent-reviewer**](categories/04-quality-security/ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
 - [**ai-writing-auditor**](categories/04-quality-security/ai-writing-auditor.md) - AI writing pattern detector and rewriter
 - [**architect-reviewer**](categories/04-quality-security/architect-reviewer.md) - Architecture review specialist
 - [**chaos-engineer**](categories/04-quality-security/chaos-engineer.md) - System resilience testing expert
@@ -214,6 +215,7 @@ Testing, security, and code quality experts.
 - [**ponder-auditor**](categories/04-quality-security/ponder-auditor.md) - Convergent multi-pass codebase, UI, and security deliberation specialist with 100% coverage gate and epistemic silence
 - [**powershell-security-hardening**](categories/04-quality-security/powershell-security-hardening.md) - PowerShell security hardening and compliance specialist
 - [**qa-expert**](categories/04-quality-security/qa-expert.md) - Test automation specialist
+- [**review-triage**](categories/04-quality-security/review-triage.md) - Pre-review risk triage that picks review depth and focus from the diff and gate results
 - [**security-auditor**](categories/04-quality-security/security-auditor.md) - Security vulnerability expert
 - [**surgeon-reviewer**](categories/04-quality-security/surgeon-reviewer.md) - Zero-noise code review with severity tiers and ship/no-ship verdict
 - [**test-automator**](categories/04-quality-security/test-automator.md) - Test automation framework expert
@@ -302,6 +304,7 @@ Product management and business analysis.
 - [**legal-advisor**](categories/08-business-product/legal-advisor.md) - Legal and compliance specialist
 - [**license-engineer**](categories/08-business-product/license-engineer.md) - Software licensing and compliance systems specialist
 - [**meeting-notes-synthesizer**](categories/08-business-product/meeting-notes-synthesizer.md) - Meeting transcript, decision log, and action-item specialist
+- [**negotiation-preparer**](categories/08-business-product/negotiation-preparer.md) - Negotiation preparation and opening declaration specialist
 - [**product-manager**](categories/08-business-product/product-manager.md) - Product strategy expert
 - [**project-manager**](categories/08-business-product/project-manager.md) - Project management specialist
 - [**sales-engineer**](categories/08-business-product/sales-engineer.md) - Technical sales expert
@@ -343,6 +346,7 @@ Research, search, and analysis specialists.
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
+- [**labor-market-analyst**](categories/10-research-analysis/labor-market-analyst.md) - Job posting trends and source coverage
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist
 - [**search-specialist**](categories/10-research-analysis/search-specialist.md) - Advanced information retrieval expert
 - [**trend-analyst**](categories/10-research-analysis/trend-analyst.md) - Emerging trends and forecasting expert
