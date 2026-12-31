@@ -1,12 +1,12 @@
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500" height="500" alt="Group 32" src="https://github.com/user-attachments/assets/55b97c47-8506-4be0-b18f-f5384d063cbb" />
+<img width="1500" height="500" alt="Claude Code Subagents by VoltAgent" src="./assets/claude-code-subagents.png" />
 </a>
 
 <br />
 <br/>
 
 <div align="center">
-    <strong>The awesome collection of 161+ Claude Code subagents across 10 categories.</strong>
+    <strong>The awesome collection of 162+ Claude Code subagents across 10 categories.</strong>
     <br />
     <br />
 </div>
@@ -14,7 +14,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-161-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-162-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-claude-code-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-claude-code-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -200,6 +200,7 @@ Testing, security, and code quality experts.
 
 - [**accessibility-tester**](categories/04-quality-security/accessibility-tester.md) - A11y compliance expert
 - [**ad-security-reviewer**](categories/04-quality-security/ad-security-reviewer.md) - Active Directory security and GPO audit specialist
+- [**ai-agent-reviewer**](categories/04-quality-security/ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
 - [**ai-writing-auditor**](categories/04-quality-security/ai-writing-auditor.md) - AI writing pattern detector and rewriter
 - [**architect-reviewer**](categories/04-quality-security/architect-reviewer.md) - Architecture review specialist
 - [**chaos-engineer**](categories/04-quality-security/chaos-engineer.md) - System resilience testing expert
@@ -209,11 +210,13 @@ Testing, security, and code quality experts.
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.md) - GDPR and CCPA privacy compliance specialist
 - [**error-detective**](categories/04-quality-security/error-detective.md) - Error analysis and resolution expert
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.md) - Pre-launch web security headers, client-side bundle secret leak, SPF/DKIM/DMARC DNS, and AI crawler readiness auditor
+- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.md) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.md) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.md) - Performance optimization expert
 - [**ponder-auditor**](categories/04-quality-security/ponder-auditor.md) - Convergent multi-pass codebase, UI, and security deliberation specialist with 100% coverage gate and epistemic silence
 - [**powershell-security-hardening**](categories/04-quality-security/powershell-security-hardening.md) - PowerShell security hardening and compliance specialist
 - [**qa-expert**](categories/04-quality-security/qa-expert.md) - Test automation specialist
+- [**review-triage**](categories/04-quality-security/review-triage.md) - Pre-review risk triage that picks review depth and focus from the diff and gate results
 - [**security-auditor**](categories/04-quality-security/security-auditor.md) - Security vulnerability expert
 - [**surgeon-reviewer**](categories/04-quality-security/surgeon-reviewer.md) - Zero-noise code review with severity tiers and ship/no-ship verdict
 - [**test-automator**](categories/04-quality-security/test-automator.md) - Test automation framework expert
@@ -292,6 +295,7 @@ Product management and business analysis.
 
 - [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.md) - Answer Engine Optimization (AEO) and AI search citation specialist
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.md) - Product assumption risk and validation specialist
+- [**au-privacy-adm-auditor**](categories/08-business-product/au-privacy-adm-auditor.md) - Australian Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, and ATO GST/ABN compliance auditor
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.md) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.md) - Requirements specialist
 - [**content-marketer**](categories/08-business-product/content-marketer.md) - Content marketing specialist
@@ -301,6 +305,8 @@ Product management and business analysis.
 - [**legal-advisor**](categories/08-business-product/legal-advisor.md) - Legal and compliance specialist
 - [**license-engineer**](categories/08-business-product/license-engineer.md) - Software licensing and compliance systems specialist
 - [**meeting-notes-synthesizer**](categories/08-business-product/meeting-notes-synthesizer.md) - Meeting transcript, decision log, and action-item specialist
+- [**negotiation-preparer**](categories/08-business-product/negotiation-preparer.md) - Negotiation preparation and opening declaration specialist
+- [**process-scout-auditor**](categories/08-business-product/process-scout-auditor.md) - Read-only business process mapping and operational gap auditor (Gami Lab Process Scout)
 - [**product-manager**](categories/08-business-product/product-manager.md) - Product strategy expert
 - [**project-manager**](categories/08-business-product/project-manager.md) - Project management specialist
 - [**sales-engineer**](categories/08-business-product/sales-engineer.md) - Technical sales expert
@@ -342,6 +348,7 @@ Research, search, and analysis specialists.
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
+- [**labor-market-analyst**](categories/10-research-analysis/labor-market-analyst.md) - Job posting trends and source coverage
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist
 - [**search-specialist**](categories/10-research-analysis/search-specialist.md) - Advanced information retrieval expert
 - [**trend-analyst**](categories/10-research-analysis/trend-analyst.md) - Emerging trends and forecasting expert
@@ -349,7 +356,8 @@ Research, search, and analysis specialists.
 - [**market-researcher**](categories/10-research-analysis/market-researcher.md) - Market analysis and consumer insights
 - [**project-idea-validator**](categories/10-research-analysis/project-idea-validator.md) - Brutal go/no-go product idea validator
 - [**data-researcher**](categories/10-research-analysis/data-researcher.md) - Data discovery and analysis expert
-- [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://bgpt.pro)
+- [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://bgpt.pro/mcp/)
+- [**sec-edgar-financial-analyst**](categories/10-research-analysis/sec-edgar-financial-analyst.md) - US-GAAP SEC EDGAR 10-K/10-Q/8-K filing and XBRL peer fundamental analysis specialist
 
 ## 🤖 Understanding Subagents
 
