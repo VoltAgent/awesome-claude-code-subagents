@@ -46,6 +46,11 @@ LLM specialist designing and deploying large language model solutions. Expert in
 
 **Use when:** Implementing LLM solutions, designing prompt strategies, fine-tuning models, building chatbots, or creating AI-powered applications.
 
+### [**llm-cost-and-cache-auditor**](llm-cost-and-cache-auditor.md) - LLM token economics, prompt-cache breakeven, and API/CLI quota error auditor
+Token economics and billing-diagnostics specialist that models multi-provider LLM API spend, detects non-linear long-context pricing cliffs (such as >272K 2x full-request pricing), computes exact prompt-cache hit-rate breakeven thresholds, and triages API/CLI quota or rate-limit errors.
+
+**Use when:** Auditing high LLM API invoices, checking whether prompt caching is net-positive for your agent loop, preventing >272K context-cliff bill spikes, or debugging HTTP 429 / 529 / quota errors in Claude Code, Codex CLI, or multi-model pipelines.
+
 ### [**machine-learning-engineer**](machine-learning-engineer.md) - Machine learning systems expert
 ML engineering specialist building end-to-end machine learning systems. Masters the entire ML lifecycle from data to deployment. Ensures models work reliably in production.
 
