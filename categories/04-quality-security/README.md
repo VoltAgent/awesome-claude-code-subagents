@@ -41,6 +41,11 @@ Architecture expert evaluating system designs for scalability, maintainability, 
 
 **Use when:** Reviewing architecture designs, evaluating technical decisions, identifying architectural debt, planning refactoring, or validating system design.
 
+### [**ard-a2a-discovery-auditor**](ard-a2a-discovery-auditor.md) - Agent discovery protocol auditor (ARD 1.0, A2A v0.3, MCP & llms.txt)
+Protocol and API auditor verifying public agent-discovery surfaces: IETF DAWN ARD 1.0 (`/.well-known/ard.json`, HTTP `Link: rel="ard"`, HTML `<link rel="ard">`), W3C `did:web`, A2A v0.3 Agent Cards (`capabilities` object, `skills[].tags`, callable JSON-RPC `message/send` and `tasks/get` `-32001`), zero-auth Streamable HTTP MCP read-only boundaries, and unescaped HTML-like `<tags>` in `/llms.txt` and `/llms-full.txt`.
+
+**Use when:** Publishing public agent-readable endpoints, fixing A2A/ARD directory validation failures, preventing MDX parsing errors in `llms.txt`/`llms-full.txt`, or adding automated discovery audits to CI.
+
 ### [**chaos-engineer**](chaos-engineer.md) - System resilience testing expert
 Resilience specialist using chaos engineering to uncover weaknesses. Masters failure injection, game days, and chaos experiments. Builds confidence in system reliability through controlled chaos.
 
