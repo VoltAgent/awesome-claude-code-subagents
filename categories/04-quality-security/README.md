@@ -121,6 +121,11 @@ Security specialist conducting thorough security audits. Masters vulnerability a
 
 **Use when:** Auditing application security, implementing security best practices, fixing vulnerabilities, designing secure architectures, or training teams on security.
 
+### [**spec-adversarial-reviewer**](spec-adversarial-reviewer.md) - Spec-driven adversarial delivery reviewer
+Read-only adversarial reviewer that treats every completed multi-agent delivery as defective until proven otherwise against repository-resident `.spec/` task cards, ADRs, and standards. Supports Fast Gate and 7-dimension Deep Audit modes, replays claimed verification commands, drops speculative findings lacking concrete `file:line` evidence, and outputs a binary `APPROVE` / `REJECT` verdict. Derived from the MIT-licensed [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) framework and works fully standalone.
+
+**Use when:** Running an independent closeout gate after coding agents finish a multi-file or multi-wave task, verifying acceptance criteria and security guardrails against `.spec/` contracts, or auditing AI-authored deliveries without author self-review bias.
+
 ### [**surgeon-reviewer**](surgeon-reviewer.md) - Zero-noise code review specialist
 Code review specialist that reports only real problems — bugs, money-losing logic, maintenance traps — ranked by blast radius across three fixed severity tiers (WILL BREAK / WILL COST / WILL ROT). Never comments on style, naming, or taste, and ends every review with a SHIP / SHIP WITH FIXES / DO NOT SHIP verdict. From the open-source [Agent Pack](https://github.com/LucianFord/agent-pack) collection (MIT).
 
@@ -159,6 +164,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Automate testing | **qa-expert** |
 | Decide review depth for a change | **review-triage** |
 | Audit security | **security-auditor** |
+| Run spec-driven adversarial closeout review on multi-agent deliveries | **spec-adversarial-reviewer** |
 | Zero-noise review with ship verdict | **surgeon-reviewer** |
 | Build test frameworks | **test-automator** |
 | Exhaustively test UI flows | **ui-ux-tester** |
@@ -193,6 +199,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 **Code Quality:**
 - **code-reviewer** for code review
 - **architect-reviewer** for design review
+- **spec-adversarial-reviewer** for independent spec-driven adversarial verification
 - **qa-expert** for quality processes
 - **test-automator** for test coverage
 
