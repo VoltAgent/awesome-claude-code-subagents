@@ -72,6 +72,11 @@ Error investigation specialist tracking down elusive bugs. Expert in log analysi
 **Use when:** Investigating production errors, analyzing error patterns, setting up error tracking, improving error handling, or debugging distributed systems.
 
 ### [**launch-readiness-auditor**](launch-readiness-auditor.md) - Pre-launch deployment hardening, DNS auth, and AI search readiness specialist
+### [**live-app-qa-verifier**](live-app-qa-verifier.md) - First-time user live web, localhost, and Android QA verifier
+Walks running apps as a new visitor to verify sign-up, forms, cross-page promises, and mobile (`390px`) / desktop (`1280px`) layouts, separating confirmed bugs (`P0`/`P1`/`P2`) from optional polish (`P3`) and re-checking fixes. Optionally pairs with [analyst.ai](https://analyst.ai/agents/claude-code/) over MCP for cloud browser and Android `.apk` execution.
+
+**Use when:** Verifying a deployed preview, local dev server, or Android `.apk` before release, diagnosing flows where unit tests pass but UI fails, or re-testing bug fixes.
+
 Audits web and SaaS repositories plus live staging/production endpoints before launch across four surfaces: client-side environment variable and sourcemap leaks (`NEXT_PUBLIC_*`, `VITE_*`, `.map`), HTTP security headers and RFC 9116 `security.txt` (Nonce CSP, HSTS, COOP, Permissions-Policy), email anti-spoofing DNS (SPF 10-lookup cap, DKIM, DMARC `p=quarantine`/`p=reject`, BIMI), and `/llms.txt` + JSON-LD AI crawler readiness.
 
 **Use when:** Preparing a production launch, auditing Next.js/Vite/Astro/Remix deployment configs for leaked secrets or missing CSP/HSTS headers, verifying SPF/DKIM/DMARC DNS records, or checking `llms.txt` and structured data.
@@ -149,6 +154,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Achieve compliance | **compliance-auditor** |
 | GDPR / CCPA privacy compliance | **gdpr-ccpa-compliance** |
 | Pre-launch security headers, bundle secrets & DNS readiness | **launch-readiness-auditor** |
+| Verify live web/Android user journeys & cross-page promises | **live-app-qa-verifier** |
 | Audit PDFs offline for fake redactions, metadata & %%EOF leaks | **pdf-redaction-auditor** |
 | Debug complex issues | **debugger** |
 | Investigate errors | **error-detective** |

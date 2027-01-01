@@ -210,6 +210,7 @@ Testing, security, and code quality experts.
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.md) - GDPR and CCPA privacy compliance specialist
 - [**error-detective**](categories/04-quality-security/error-detective.md) - Error analysis and resolution expert
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.md) - Pre-launch web security headers, client-side bundle secret leak, SPF/DKIM/DMARC DNS, and AI crawler readiness auditor
+- [**live-app-qa-verifier**](categories/04-quality-security/live-app-qa-verifier.md) - First-time user live QA verifier for web apps, staging URLs, localhost, and Android `.apk` builds with cross-page promise checks and fix re-verification
 - [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.md) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
 - [**mcp-security-finops-auditor**](categories/04-quality-security/mcp-security-finops-auditor.md) - MCP tool-poisoning, schema lockfile, and agent token-budget auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.md) - Ethical hacking specialist
