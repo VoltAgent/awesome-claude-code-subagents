@@ -219,6 +219,7 @@ Testing, security, and code quality experts.
 - [**qa-expert**](categories/04-quality-security/qa-expert.md) - Test automation specialist
 - [**review-triage**](categories/04-quality-security/review-triage.md) - Pre-review risk triage that picks review depth and focus from the diff and gate results
 - [**security-auditor**](categories/04-quality-security/security-auditor.md) - Security vulnerability expert
+- [**spec-adversarial-reviewer**](categories/04-quality-security/spec-adversarial-reviewer.md) - Spec-driven adversarial reviewer verifying multi-agent deliveries against .spec/ task cards and ADRs
 - [**surgeon-reviewer**](categories/04-quality-security/surgeon-reviewer.md) - Zero-noise code review with severity tiers and ship/no-ship verdict
 - [**test-automator**](categories/04-quality-security/test-automator.md) - Test automation framework expert
 - [**ui-ux-tester**](categories/04-quality-security/ui-ux-tester.md) - Exhaustive documented-flow UI tester
