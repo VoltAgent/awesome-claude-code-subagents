@@ -349,6 +349,7 @@ Research, search, and analysis specialists.
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.md) - A/B test analysis and ship/no-ship decision specialist
 - [**citation-integrity-auditor**](categories/10-research-analysis/citation-integrity-auditor.md) - Academic DOI, BibTeX, retraction, and citation metadata-drift auditor
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.md) - User cohort retention and behavioral analysis specialist
+- [**fda-gxp-regulatory-analyst**](categories/10-research-analysis/fda-gxp-regulatory-analyst.md) - FDA, EU/UK GMP, QMSR (ISO 13485), 510(k), CRL, and CDMO audit dossier regulatory specialist (works with primary agency records or optional keyless [Seal GxP MCP](https://github.com/opvia/seal-gxp-mcp))
 - [**first-principles-thinking**](categories/10-research-analysis/first-principles-thinking.md) - First principles problem-solving specialist
 - [**labor-market-analyst**](categories/10-research-analysis/labor-market-analyst.md) - Job posting trends and source coverage
 - [**research-analyst**](categories/10-research-analysis/research-analyst.md) - Comprehensive research specialist

@@ -1,6 +1,6 @@
 {
   "name": "voltagent-research",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "Research, search, and analysis specialists - market research, competitive analysis, trend forecasting, and idea validation",
   "author": {
     "name": "VoltAgent Community",
@@ -14,6 +14,7 @@
     "./cohort-analysis.md",
     "./competitive-analyst.md",
     "./data-researcher.md",
+    "./fda-gxp-regulatory-analyst.md",
     "./first-principles-thinking.md",
     "./labor-market-analyst.md",
     "./market-researcher.md",
