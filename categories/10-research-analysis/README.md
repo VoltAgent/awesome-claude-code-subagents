@@ -31,6 +31,11 @@ Retention analysis expert understanding how user groups behave over time. Diagno
 
 **Use when:** Analyzing user retention, diagnosing where the retention curve drops, finding activation behaviors, comparing cohort performance over time, or assessing product-market fit signals.
 
+### [**fda-gxp-regulatory-analyst**](fda-gxp-regulatory-analyst.md) - FDA, EU/UK GMP, QMSR (ISO 13485), 510(k), CRL, and CDMO audit dossier regulatory specialist
+Life-sciences regulatory intelligence specialist compiling primary-source FDA, openFDA, EMA EudraGMDP, and UK MHRA audit dossiers, mapping legacy 21 CFR Part 820 procedures to FDA QMSR (ISO 13485:2016), and benchmarking 510(k)/PMA timelines and CRL risk. Works with local/pasted records, `fda.gov` fetches, or optional keyless [`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) integration.
+
+**Use when:** Conducting CDMO/supplier FDA and EU/UK GMP due diligence, planning Form 483 responses, mapping 21 CFR 820 to QMSR ISO 13485, benchmarking 510(k)/PMA clearances, or checking Orange/Purple Book and EU MDR classifications.
+
 ### [**first-principles-thinking**](first-principles-thinking.md) - First principles problem-solving specialist
 Strategic thinking specialist breaking complex problems down to irreducible truths and rebuilding solutions from scratch. Applies the 5-step first principles method and 5D structured problem-solving framework to cut through assumptions.
 
@@ -93,7 +98,8 @@ Scientific literature specialist using [BGPT MCP](https://bgpt.pro/mcp/) to sear
 | Analyze A/B test results | **ab-test-analysis** |
 | Audit academic DOIs, BibTeX, and retractions | **citation-integrity-auditor** |
 | Analyze user retention | **cohort-analysis** |
-| Challenge assumptions from scratch | **first-principles-thinking** |
+| Challenge assumptions from scratch | **fda-gxp-regulatory-analyst** | FDA/EU GMP audit dossiers, Form 483s, CRLs, QMSR, 510(k)/PMA benchmarks | Life sciences QA/RA, CDMO qualification, medical device regulatory strategy |
+| **first-principles-thinking** |
 | Compare advertised demand for jobs | **labor-market-analyst** |
 | Deep topic research | **research-analyst** |
 | Find specific information | **search-specialist** |
