@@ -203,6 +203,7 @@ Testing, security, and code quality experts.
 - [**ai-agent-reviewer**](categories/04-quality-security/ai-agent-reviewer.md) - Production readiness review for LLM agent and AI automation code
 - [**ai-writing-auditor**](categories/04-quality-security/ai-writing-auditor.md) - AI writing pattern detector and rewriter
 - [**architect-reviewer**](categories/04-quality-security/architect-reviewer.md) - Architecture review specialist
+- [**blind-jury-reviewer**](categories/04-quality-security/blind-jury-reviewer.md) - Zero-context blind rubric & hard-floor QA reviewer that grades agent deliverables strictly from evidence
 - [**chaos-engineer**](categories/04-quality-security/chaos-engineer.md) - System resilience testing expert
 - [**code-reviewer**](categories/04-quality-security/code-reviewer.md) - Code quality guardian
 - [**compliance-auditor**](categories/04-quality-security/compliance-auditor.md) - Regulatory compliance expert
