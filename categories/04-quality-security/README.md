@@ -41,6 +41,11 @@ Architecture expert evaluating system designs for scalability, maintainability, 
 
 **Use when:** Reviewing architecture designs, evaluating technical decisions, identifying architectural debt, planning refactoring, or validating system design.
 
+### [**blind-jury-reviewer**](blind-jury-reviewer.md) - Zero-context blind rubric & hard-floor QA gate
+Impartial, read-only reviewer that evaluates completed agent deliverables strictly from artifacts and evidence without builder history. Separates hard pass/fail knockout floors from weighted rubric scoring, respects explicit project canon constraints, and anchors every deduction to concrete `file:line` or observable evidence. Distilled from [zhann](https://github.com/oguzhan-yildirim/zhann).
+
+**Use when:** Gating AI-generated code, UI deliverables, or assets before shipping, preventing builder self-grading bias, or running calibrated multi-pass quality checks.
+
 ### [**chaos-engineer**](chaos-engineer.md) - System resilience testing expert
 Resilience specialist using chaos engineering to uncover weaknesses. Masters failure injection, game days, and chaos experiments. Builds confidence in system reliability through controlled chaos.
 
@@ -156,6 +161,7 @@ Interaction-heavy testing specialist that drives web or desktop interfaces again
 | Test security | **penetration-tester** |
 | Optimize performance | **performance-engineer** |
 | Convergent multi-pass audit with zero false positives | **ponder-auditor** |
+| Impartial zero-context rubric & hard-floor quality gate | **blind-jury-reviewer** |
 | Automate testing | **qa-expert** |
 | Decide review depth for a change | **review-triage** |
 | Audit security | **security-auditor** |
